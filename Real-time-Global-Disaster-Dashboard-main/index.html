@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Disaster Management Dashboard - Advanced Analytics</title>
+    
+    <!-- External Libraries -->
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+        .animate-pulse-custom {
+            animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        
+        .severity-critical { background: linear-gradient(135deg, #ef4444, #dc2626); }
+        .severity-high { background: linear-gradient(135deg, #f97316, #ea580c); }
+        .severity-medium { background: linear-gradient(135deg, #eab308, #ca8a04); }
+        .severity-low { background: linear-gradient(135deg, #22c55e, #16a34a); }
+        
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        
+        .realtime-indicator {
+            animation: blink 1.5s linear infinite;
+        }
+        
+        @keyframes blink {
+            0%, 50% { opacity: 1; }
+            51%, 100% { opacity: 0.3; }
+        }
+        
+        .chart-container {
+            position: relative;
+            height: 300px;
+            width: 100%;
+        }
+        
+        .advanced-chart-container {
+            position: relative;
+            height: 400px;
+            width: 100%;
+        }
+        
+        .notification {
+            animation: slideIn 0.5s ease-out;
+        }
+        
+        @keyframes slideIn {
+            from { transform: translateX(100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        
+        .debug-info {
+            font-family: monospace;
+            font-size: 12px;
+            background: #f3f4f6;
+            padding: 8px;
+            border-radius: 4px;
+            margin: 8px 0;
+            border-left: 4px solid #3b82f6;
+        }
+        
+        .system-status {
+            position: fixed;
+            top: 4px;
+            left: 4px;
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 8px 12px;
+            border-radius: 8px;
+            font-size: 12px;
+            z-index: 1000;
+            font-family: monospace;
+        }
+        
+        .word-cloud-container {
+            position: relative;
+            width: 100%;
+            height: 400px;
+            background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        .word-tag {
+            display: inline-block;
+            margin: 2px;
+            padding: 4px 8px;
+            border-radius: 4px;
+            color: white;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .word-tag:hover {
+            transform: scale(1.1);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        
+        .choropleth-container {
+            position: relative;
+            width: 100%;
+            height: 400px;
+        }
+        
+        .radar-chart-container {
+            position: relative;
+            width: 100%;
+            height: 400px;
+            background: radial-gradient(circle, rgba(59, 130, 246, 0.05) 0%, rgba(59, 130, 246, 0.1) 100%);
+            border-radius: 8px;
+        }
+        
+        .stream-graph-container {
+            position: relative;
+            width: 100%;
+            height: 400px;
+        }
+        
+        .analytics-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+        }
+        
+        @media (max-width: 1024px) {
+            .analytics-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .loading-spinner {
+            border: 3px solid #f3f4f6;
+            border-top: 3px solid #3b82f6;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 20px auto;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .tab-button {
+            padding: 8px 16px;
+            border: 2px solid #e5e7eb;
+            background: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .tab-button.active {
+            background: #3b82f6;
+            color: white;
+            border-color: #3b82f6;
+        }
+        
+        .tab-button:hover:not(.active) {
+            background: #f3f4f6;
+        }
+        
+        .word-cloud-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 8px;
+            padding: 20px;
+            height: 100%;
+            align-content: start;
+        }
+        
+        .word-cloud-visual {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            display: flex;
+            flex-wrap: wrap;
+            align-content: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 20px;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    
+    <script type="text/babel">
+        const { useState, useEffect, useRef, useCallback } = React;
+        
+        // System Status Component
+        const SystemStatus = ({ status, lastUpdate, apiConnected, wsConnected, debugMode }) => {
+            if (!debugMode) return null;
+            
+            return (
+                <div className="system-status">
+                    <div>API: {apiConnected ? '✅' : '❌'}</div>
+                    <div>WS: {wsConnected ? '✅' : '❌'}</div>
+                    <div>Data: {status?.database_insights || 0} insights</div>
+                    <div>Updated: {lastUpdate ? new Date(lastUpdate).toLocaleTimeString() : 'Never'}</div>
+                </div>
+            );
+        };
+        
+        // Fixed Word Cloud Component
+        const WordCloud = ({ data }) => {
+            const containerRef = useRef(null);
+            const [displayMode, setDisplayMode] = useState('visual'); // 'visual' or 'grid'
+            
+            // Color function based on severity
+            const getColor = (item) => {
+                if (!item || !item.max_severity) return '#3b82f6';
+                
+                const severity = item.max_severity;
+                if (severity >= 8) return '#dc2626';
+                if (severity >= 6) return '#ea580c';
+                if (severity >= 4) return '#ca8a04';
+                return '#16a34a';
+            };
+            
+            // Calculate font size based on word frequency
+            const getFontSize = (size, maxSize) => {
+                const ratio = size / maxSize;
+                return Math.max(12, Math.min(36, 12 + (ratio * 24)));
+            };
+            
+            const renderVisualWordCloud = () => {
+                if (!data || data.length === 0) return null;
+                
+                const maxSize = Math.max(...data.map(d => d.size));
+                
+                // Create visual word cloud using CSS transforms
+                return data.slice(0, 30).map((item, index) => {
+                    // Calculate position using spiral algorithm
+                    const angle = index * 0.5;
+                    const radius = 2 + index * 8;
+                    const x = Math.cos(angle) * radius;
+                    const y = Math.sin(angle) * radius;
+                    
+                    return (
+                        <span
+                            key={item.text}
+                            className="word-tag"
+                            style={{
+                                backgroundColor: getColor(item),
+                                fontSize: `${getFontSize(item.size, maxSize)}px`,
+                                position: 'absolute',
+                                left: `${50 + x}%`,
+                                top: `${50 + y}%`,
+                                transform: 'translate(-50%, -50%)',
+                                zIndex: Math.floor(item.size / 5) + 1,
+                                animationDelay: `${index * 0.1}s`,
+                                animation: 'fadeIn 0.5s ease-out forwards',
+                                opacity: 0
+                            }}
+                            title={`${item.text} - Count: ${item.size}, Max Severity: ${item.max_severity}`}
+                        >
+                            {item.text}
+                        </span>
+                    );
+                });
+            };
+            
+            const renderGridWordCloud = () => {
+                if (!data || data.length === 0) return null;
+                
+                return (
+                    <div className="word-cloud-grid">
+                        {data.slice(0, 20).map((item, index) => (
+                            <div
+                                key={item.text}
+                                className="word-tag text-center"
+                                style={{
+                                    backgroundColor: getColor(item),
+                                    fontSize: `${Math.max(10, Math.min(16, item.size / 3))}px`
+                                }}
+                                title={`Count: ${item.size}, Severity: ${item.max_severity}`}
+                            >
+                                {item.text}
+                            </div>
+                        ))}
+                    </div>
+                );
+            };
+            
+            return (
+                <div className="bg-white p-6 rounded-lg shadow-lg card-hover">
+                    <div className="flex items-center justify-between mb-4">
+                        <div className="flex items-center">
+                            <span className="text-2xl mr-3">☁️</span>
+                            <h3 className="text-lg font-semibold text-gray-800">Trending Keywords</h3>
+                        </div>
+                        <div className="flex items-center space-x-2">
+                            <button
+                                onClick={() => setDisplayMode(displayMode === 'visual' ? 'grid' : 'visual')}
+                                className="text-xs px-2 py-1 bg-gray-200 rounded hover:bg-gray-300 transition-colors"
+                            >
+                                {displayMode === 'visual' ? 'Grid View' : 'Cloud View'}
+                            </button>
+                            <span className="text-sm text-gray-500">
+                                {data?.length || 0} words
+                            </span>
+                        </div>
+                    </div>
+                    
+                    <div className="word-cloud-container">
+                        {data && data.length > 0 ? (
+                            <div className={displayMode === 'visual' ? 'word-cloud-visual' : ''}>
+                                {displayMode === 'visual' ? renderVisualWordCloud() : renderGridWordCloud()}
+                            </div>
+                        ) : (
+                            <div className="absolute inset-0 flex items-center justify-center">
+                                <div className="text-center text-gray-500">
+                                    <div className="loading-spinner"></div>
+                                    <p>Loading keyword analysis...</p>
+                                </div>
+                            </div>
+                        )}
+                    </div>
+                    
+                    <style jsx>{`
+                        @keyframes fadeIn {
+                            from { opacity: 0; transform: translate(-50%, -50%) scale(0.5); }
+                            to { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+                        }
+                    `}</style>
+                </div>
+            );
+        };
+        
+        // Choropleth Map Component
+        const ChoroplethMap = ({ data }) => {
+            const containerRef = useRef(null);
+            
+            useEffect(() => {
+                if (!data || data.length === 0 || !containerRef.current) return;
+                
+                const plotData = [{
+                    type: 'choropleth',
+                    locations: data.map(d => d.country_code),
+                    z: data.map(d => d.incident_count),
+                    text: data.map(d => `${d.country_name}<br>Incidents: ${d.incident_count}<br>Avg Severity: ${d.avg_severity}`),
+                    colorscale: [
+                        [0, '#e5f3ff'],
+                        [0.2, '#b3d9ff'],
+                        [0.4, '#66b3ff'],
+                        [0.6, '#1a8cff'],
+                        [0.8, '#0066cc'],
+                        [1, '#004d99']
+                    ],
+                    colorbar: {
+                        title: "Incidents",
+                        thickness: 15,
+                        len: 0.5
+                    }
+                }];
+                
+                const layout = {
+                    title: '',
+                    geo: {
+                        projection: { type: 'natural earth' },
+                        showframe: false,
+                        showcoastlines: true,
+                        bgcolor: 'rgba(0,0,0,0)'
+                    },
+                    margin: { t: 0, r: 0, b: 0, l: 0 },
+                    paper_bgcolor: 'rgba(0,0,0,0)',
+                    plot_bgcolor: 'rgba(0,0,0,0)',
+                    font: { size: 10 }
+                };
+                
+                Plotly.newPlot(containerRef.current, plotData, layout, { 
+                    responsive: true,
+                    displayModeBar: false 
+                });
+                
+                return () => {
+                    if (containerRef.current) {
+                        Plotly.purge(containerRef.current);
+                    }
+                };
+            }, [data]);
+            
+            return (
+                <div className="bg-white p-6 rounded-lg shadow-lg card-hover">
+                    <div className="flex items-center justify-between mb-4">
+                        <div className="flex items-center">
+                            <span className="text-2xl mr-3">🗺️</span>
+                            <h3 className="text-lg font-semibold text-gray-800">Global Incident Map</h3>
+                        </div>
+                        <span className="text-sm text-gray-500">
+                            {data?.length || 0} countries
+                        </span>
+                    </div>
+                    <div className="choropleth-container">
+                        <div ref={containerRef}></div>
+                        {(!data || data.length === 0) && (
+                            <div className="absolute inset-0 flex items-center justify-center bg-gray-50 bg-opacity-75 rounded-lg">
+                                <p className="text-gray-500">Loading geographic data...</p>
+                            </div>
+                        )}
+                    </div>
+                </div>
+            );
+        };
+        
+        // Radar Chart Component
+        const RadarChart = ({ data }) => {
+            const containerRef = useRef(null);
+            
+            useEffect(() => {
+                if (!data || data.length === 0 || !containerRef.current) return;
+                
+                const categories = ['Severity', 'Frequency', 'Confidence', 'Sentiment'];
+                const colors = ['#ef4444', '#f97316', '#eab308', '#22c55e', '#3b82f6', '#8b5cf6', '#ec4899', '#06b6d4'];
+                
+                const plotData = data.slice(0, 8).map((item, index) => ({
+                    type: 'scatterpolar',
+                    r: [item.severity, item.frequency, item.confidence, item.sentiment_positivity],
+                    theta: categories,
+                    fill: 'toself',
+                    name: item.disaster_type.length > 15 ? item.disaster_type.substring(0, 15) + '...' : item.disaster_type,
+                    line: { color: colors[index] },
+                    marker: { color: colors[index] }
+                }));
+                
+                const layout = {
+                    polar: {
+                        radialaxis: {
+                            visible: true,
+                            range: [0, 100],
+                            tickfont: { size: 10 }
+                        }
+                    },
+                    legend: {
+                        x: 1,
+                        y: 1,
+                        font: { size: 10 },
+                        orientation: 'v'
+                    },
+                    margin: { t: 20, r: 120, b: 20, l: 20 },
+                    paper_bgcolor: 'rgba(0,0,0,0)',
+                    plot_bgcolor: 'rgba(0,0,0,0)',
+                    showlegend: true
+                };
+                
+                Plotly.newPlot(containerRef.current, plotData, layout, { 
+                    responsive: true,
+                    displayModeBar: false 
+                });
+                
+                return () => {
+                    if (containerRef.current) {
+                        Plotly.purge(containerRef.current);
+                    }
+                };
+            }, [data]);
+            
+            return (
+                <div className="bg-white p-6 rounded-lg shadow-lg card-hover">
+                    <div className="flex items-center justify-between mb-4">
+                        <div className="flex items-center">
+                            <span className="text-2xl mr-3">🕷️</span>
+                            <h3 className="text-lg font-semibold text-gray-800">Disaster Profile Analysis</h3>
+                        </div>
+                        <span className="text-sm text-gray-500">
+                            {data?.length || 0} types
+                        </span>
+                    </div>
+                    <div className="radar-chart-container">
+                        <div ref={containerRef}></div>
+                        {(!data || data.length === 0) && (
+                            <div className="absolute inset-0 flex items-center justify-center bg-gray-50 bg-opacity-75 rounded-lg">
+                                <p className="text-gray-500">Loading disaster profiles...</p>
+                            </div>
+                        )}
+                    </div>
+                </div>
+            );
+        };
+        
+        // Stream Graph Component
+        const StreamGraph = ({ data }) => {
+            const containerRef = useRef(null);
+            
+            useEffect(() => {
+                if (!data || data.length === 0 || !containerRef.current) return;
+                
+                const colors = ['#ef4444', '#f97316', '#eab308', '#22c55e', '#3b82f6', '#8b5cf6', '#ec4899', '#06b6d4', '#84cc16', '#f59e0b'];
+                
+                const plotData = data.map((series, index) => ({
+                    x: series.data.map(d => d.date),
+                    y: series.data.map(d => d.count),
+                    type: 'scatter',
+                    mode: 'lines',
+                    fill: 'tonexty',
+                    name: series.name.length > 20 ? series.name.substring(0, 20) + '...' : series.name,
+                    line: { 
+                        color: colors[index % colors.length],
+                        width: 2
+                    },
+                    fillcolor: colors[index % colors.length] + '40',
+                    hovertemplate: '<b>%{fullData.name}</b><br>Date: %{x}<br>Incidents: %{y}<extra></extra>'
+                }));
+                
+                const layout = {
+                    title: '',
+                    xaxis: {
+                        title: 'Date',
+                        type: 'date',
+                        tickformat: '%m/%d'
+                    },
+                    yaxis: {
+                        title: 'Number of Incidents',
+                        tickformat: 'd'
+                    },
+                    hovermode: 'x unified',
+                    legend: {
+                        x: 1,
+                        y: 1,
+                        font: { size: 10 },
+                        orientation: 'v'
+                    },
+                    margin: { t: 20, r: 120, b: 60, l: 60 },
+                    paper_bgcolor: 'rgba(0,0,0,0)',
+                    plot_bgcolor: 'rgba(0,0,0,0)',
+                    showlegend: true
+                };
+                
+                Plotly.newPlot(containerRef.current, plotData, layout, { 
+                    responsive: true,
+                    displayModeBar: false 
+                });
+                
+                return () => {
+                    if (containerRef.current) {
+                        Plotly.purge(containerRef.current);
+                    }
+                };
+            }, [data]);
+            
+            return (
+                <div className="bg-white p-6 rounded-lg shadow-lg card-hover">
+                    <div className="flex items-center justify-between mb-4">
+                        <div className="flex items-center">
+                            <span className="text-2xl mr-3">🌊</span>
+                            <h3 className="text-lg font-semibold text-gray-800">Disaster Evolution Timeline</h3>
+                        </div>
+                        <span className="text-sm text-gray-500">
+                            {data?.length || 0} series
+                        </span>
+                    </div>
+                    <div className="stream-graph-container">
+                        <div ref={containerRef}></div>
+                        {(!data || data.length === 0) && (
+                            <div className="absolute inset-0 flex items-center justify-center bg-gray-50 bg-opacity-75 rounded-lg">
+                                <p className="text-gray-500">Loading timeline data...</p>
+                            </div>
+                        )}
+                    </div>
+                </div>
+            );
+        };
+        
+        // Real-time notification component
+        const NotificationSystem = ({ notifications, onRemove }) => {
+            return (
+                <div className="fixed top-4 right-4 z-50 space-y-2">
+                    {notifications.map(notification => (
+                        <div 
+                            key={notification.id}
+                            className={`notification p-4 rounded-lg shadow-lg text-white max-w-sm ${
+                                notification.type === 'critical' ? 'bg-red-600' :
+                                notification.type === 'high' ? 'bg-orange-600' :
+                                notification.type === 'info' ? 'bg-blue-600' : 'bg-gray-600'
+                            }`}
+                            onClick={() => onRemove(notification.id)}
+                        >
+                            <div className="flex items-start space-x-2">
+                                <div className="flex-1">
+                                    <p className="font-semibold text-sm">{notification.title}</p>
+                                    <p className="text-xs mt-1">{notification.message}</p>
+                                    <p className="text-xs mt-1 opacity-75">{notification.location}</p>
+                                </div>
+                                <button className="text-white hover:text-gray-200">×</button>
+                            </div>
+                        </div>
+                    ))}
+                </div>
+            );
+        };
+        
+        // Real-time stats component
+        const LiveStatsCard = ({ stats, isConnected, systemStatus }) => {
+            return (
+                <div className="grid grid-cols-1 md:grid-cols-4 gap-4 mb-6">
+                    <div className="bg-white p-6 rounded-lg shadow-lg card-hover">
+                        <div className="flex items-center justify-between">
+                            <div>
+                                <p className="text-sm font-medium text-gray-600">Total Incidents</p>
+                                <p className="text-3xl font-bold text-gray-900">{stats.total_incidents || 0}</p>
+                            </div>
+                            <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
+                                <span className="text-blue-600 text-xl">📊</span>
+                            </div>
+                        </div>
+                        <div className="mt-2 flex items-center justify-between">
+                            <div className="flex items-center">
+                                <span className={`w-2 h-2 rounded-full mr-2 realtime-indicator ${isConnected ? 'bg-green-500' : 'bg-red-500'}`}></span>
+                                <span className="text-xs text-gray-500">{isConnected ? 'Live' : 'Offline'}</span>
+                            </div>
+                            <span className="text-xs text-gray-400">DB: {systemStatus?.database_insights || 0}</span>
+                        </div>
+                    </div>
+                    
+                    <div className="bg-white p-6 rounded-lg shadow-lg card-hover">
+                        <div className="flex items-center justify-between">
+                            <div>
+                                <p className="text-sm font-medium text-gray-600">Critical Alerts</p>
+                                <p className="text-3xl font-bold text-red-600">{stats.urgent_incidents || 0}</p>
+                            </div>
+                            <div className="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center">
+                                <span className="text-red-600 text-xl">🚨</span>
+                            </div>
+                        </div>
+                        <div className="mt-2">
+                            <span className="text-xs text-gray-400">
+                                Recent: {systemStatus?.recent_activity || 0}/hr
+                            </span>
+                        </div>
+                    </div>
+                    
+                    <div className="bg-white p-6 rounded-lg shadow-lg card-hover">
+                        <div className="flex items-center justify-between">
+                            <div>
+                                <p className="text-sm font-medium text-gray-600">Avg Sentiment</p>
+                                <p className={`text-3xl font-bold ${
+                                    (stats.avg_sentiment || 0) > -0.3 ? 'text-green-600' :
+                                    (stats.avg_sentiment || 0) > -0.7 ? 'text-orange-600' : 'text-red-600'
+                                }`}>
+                                    {((stats.avg_sentiment || 0) * 100).toFixed(0)}%
+                                </p>
+                            </div>
+                            <div className="w-12 h-12 bg-yellow-100 rounded-full flex items-center justify-center">
+                                <span className="text-yellow-600 text-xl">😊</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div className="bg-white p-6 rounded-lg shadow-lg card-hover">
+                        <div className="flex items-center justify-between">
+                            <div>
+                                <p className="text-sm font-medium text-gray-600">Top Location</p>
+                                <p className="text-lg font-bold text-gray-900 truncate">
+                                    {stats.top_location || 'No data'}
+                                </p>
+                            </div>
+                            <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center">
+                                <span className="text-green-600 text-xl">🌍</span>
+                            </div>
+                        </div>
+                        <div className="mt-2">
+                            <span className="text-xs text-gray-400">
+                                Type: {stats.top_disaster_type || 'None'}
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            );
+        };
+        
+        // Enhanced chart component with better empty state handling
+        const RealTimeChart = ({ title, data, type = 'line', icon }) => {
+            const chartRef = useRef(null);
+            const canvasRef = useRef(null);
+            
+            useEffect(() => {
+                if (!canvasRef.current) return;
+                
+                const ctx = canvasRef.current.getContext('2d');
+                
+                // Destroy existing chart
+                if (chartRef.current) {
+                    chartRef.current.destroy();
+                }
+                
+                // Handle empty data
+                if (!data || data.length === 0) {
+                    // Create empty chart
+                    chartRef.current = new Chart(ctx, {
+                        type: type,
+                        data: {
+                            labels: ['No Data'],
+                            datasets: [{
+                                label: title,
+                                data: [0],
+                                borderColor: '#e5e7eb',
+                                backgroundColor: 'rgba(229, 231, 235, 0.5)',
+                            }]
+                        },
+                        options: {
+                            responsive: true,
+                            maintainAspectRatio: false,
+                            plugins: {
+                                legend: { display: false },
+                                tooltip: { enabled: false }
+                            }
+                        }
+                    });
+                    return;
+                }
+                
+                const chartData = {
+                    labels: data.map(item => {
+                        if (item.hour) return new Date(item.hour).toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'});
+                        if (item.date) return item.date;
+                        if (item.name) return item.name;
+                        return item.label || 'Unknown';
+                    }),
+                    datasets: [{
+                        label: title,
+                        data: data.map(item => item.value || item.count || item.avg_sentiment || item.incident_count || 0),
+                        borderColor: type === 'line' ? '#3b82f6' : undefined,
+                        backgroundColor: type === 'line' ? 
+                            'rgba(59, 130, 246, 0.1)' : 
+                            data.map((_, index) => `hsl(${index * 360 / data.length}, 70%, 60%)`),
+                        tension: type === 'line' ? 0.4 : undefined,
+                        fill: type === 'line'
+                    }]
+                };
+                
+                chartRef.current = new Chart(ctx, {
+                    type: type,
+                    data: chartData,
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        scales: type === 'pie' || type === 'doughnut' ? {} : {
+                            y: {
+                                beginAtZero: true
+                            }
+                        },
+                        plugins: {
+                            legend: {
+                                display: type === 'pie' || type === 'doughnut'
+                            }
+                        },
+                        animation: {
+                            duration: 1000,
+                            easing: 'easeInOutQuart'
+                        }
+                    }
+                });
+                
+                return () => {
+                    if (chartRef.current) {
+                        chartRef.current.destroy();
+                    }
+                };
+            }, [data, type, title]);
+            
+            return (
+                <div className="bg-white p-6 rounded-lg shadow-lg card-hover">
+                    <div className="flex items-center justify-between mb-4">
+                        <div className="flex items-center">
+                            <span className="text-2xl mr-3">{icon}</span>
+                            <h3 className="text-lg font-semibold text-gray-800">{title}</h3>
+                        </div>
+                        <span className="text-sm text-gray-500">
+                            {data?.length || 0} points
+                        </span>
+                    </div>
+                    <div className="chart-container">
+                        <canvas ref={canvasRef}></canvas>
+                    </div>
+                    {(!data || data.length === 0) && (
+                        <div className="absolute inset-0 flex items-center justify-center bg-gray-50 bg-opacity-75 rounded-lg">
+                            <p className="text-gray-500">Waiting for data...</p>
+                        </div>
+                    )}
+                </div>
+            );
+        };
+        
+        // Recent incidents feed with better empty state
+        const RecentIncidentsFeed = ({ insights }) => {
+            const getSeverityClass = (score) => {
+                if (score >= 9) return 'severity-critical';
+                if (score >= 7) return 'severity-high';
+                if (score >= 5) return 'severity-medium';
+                return 'severity-low';
+            };
+            
+            const displayInsights = insights?.slice(0, 10) || [];
+            
+            return (
+                <div className="bg-white p-6 rounded-lg shadow-lg card-hover">
+                    <div className="flex items-center justify-between mb-4">
+                        <div className="flex items-center">
+                            <span className="text-2xl mr-3">📰</span>
+                            <h3 className="text-lg font-semibold text-gray-800">Recent Incidents</h3>
+                        </div>
+                        <span className="text-sm text-gray-500">
+                            {displayInsights.length} items
+                        </span>
+                    </div>
+                    <div className="space-y-3 max-h-80 overflow-y-auto">
+                        {displayInsights.length === 0 ? (
+                            <div className="text-center py-8 text-gray-500">
+                                <p>Waiting for disaster reports...</p>
+                                <p className="text-sm mt-2">System is monitoring Reddit feeds</p>
+                            </div>
+                        ) : (
+                            displayInsights.map((insight, index) => (
+                                <div key={insight.post_id || index} className="border-l-4 border-blue-500 pl-4 py-2">
+                                    <div className="flex items-center justify-between mb-1">
+                                        <span className={`px-2 py-1 rounded text-white text-xs font-medium ${getSeverityClass(insight.severity_score)}`}>
+                                            {insight.disaster_type}
+                                        </span>
+                                        <span className="text-xs text-gray-500">
+                                            {insight.date_time ? new Date(insight.date_time).toLocaleTimeString() : 'Unknown time'}
+                                        </span>
+                                    </div>
+                                    <p className="text-sm text-gray-700 mb-1">
+                                        {insight.location && <span className="font-medium">📍 {insight.location}</span>}
+                                    </p>
+                                    <div className="flex items-center space-x-2">
+                                        <span className={`px-2 py-1 rounded text-xs ${
+                                            insight.urgency_level === 'Critical' ? 'bg-red-100 text-red-800' :
+                                            insight.urgency_level === 'High' ? 'bg-orange-100 text-orange-800' :
+                                            'bg-yellow-100 text-yellow-800'
+                                        }`}>
+                                            {insight.urgency_level}
+                                        </span>
+                                        <span className="text-xs text-gray-500">
+                                            Confidence: {((insight.confidence_score || 0) * 100).toFixed(0)}%
+                                        </span>
+                                    </div>
+                                </div>
+                            ))
+                        )}
+                    </div>
+                </div>
+            );
+        };
+        
+        // Tab Navigation Component
+        const TabNavigation = ({ activeTab, onTabChange }) => {
+            const tabs = [
+                { id: 'overview', label: 'Overview', icon: '📊' },
+                { id: 'advanced', label: 'Advanced Analytics', icon: '🔬' }
+            ];
+            
+            return (
+                <div className="flex space-x-4 mb-6">
+                    {tabs.map(tab => (
+                        <button
+                            key={tab.id}
+                            onClick={() => onTabChange(tab.id)}
+                            className={`tab-button rounded-lg ${activeTab === tab.id ? 'active' : ''}`}
+                        >
+                            <span className="mr-2">{tab.icon}</span>
+                            {tab.label}
+                        </button>
+                    ))}
+                </div>
+            );
+        };
+        
+        // Main Dashboard Component
+        const Dashboard = () => {
+            const [dashboardData, setDashboardData] = useState({
+                current_stats: {},
+                recent_insights: [],
+                disaster_trends: {},
+                location_data: {},
+                sentiment_timeline: [],
+                advanced_analytics: {
+                    choropleth_data: [],
+                    radar_data: [],
+                    word_cloud_data: [],
+                    stream_data: []
+                },
+                system_status: {}
+            });
+            const [notifications, setNotifications] = useState([]);
+            const [isConnected, setIsConnected] = useState(false);
+            const [apiConnected, setApiConnected] = useState(false);
+            const [lastUpdate, setLastUpdate] = useState(null);
+            const [systemStatus, setSystemStatus] = useState({});
+            const [debugMode, setDebugMode] = useState(false);
+            const [activeTab, setActiveTab] = useState('overview');
+            const wsRef = useRef(null);
+            
+            // Fetch system status
+            const fetchSystemStatus = useCallback(async () => {
+                try {
+                    const response = await fetch('http://127.0.0.1:8000/system-status');
+                    if (response.ok) {
+                        const status = await response.json();
+                        setSystemStatus(status);
+                        setApiConnected(true);
+                    }
+                } catch (error) {
+                    setApiConnected(false);
+                    console.error('System status fetch failed:', error);
+                }
+            }, []);
+            
+            // WebSocket connection
+            const connectWebSocket = useCallback(() => {
+                if (wsRef.current?.readyState === WebSocket.OPEN) {
+                    return;
+                }
+                
+                try {
+                    wsRef.current = new WebSocket('ws://127.0.0.1:8000/ws/insights');
+                    
+                    wsRef.current.onopen = () => {
+                        console.log('WebSocket connected');
+                        setIsConnected(true);
+                    };
+                    
+                    wsRef.current.onmessage = (event) => {
+                        const message = JSON.parse(event.data);
+                        
+                        if (message.type === 'new_insight') {
+                            const insight = message.data;
+                            
+                            // Add notification for critical incidents
+                            if (insight.urgency_level === 'Critical' || insight.severity_score >= 8) {
+                                const notification = {
+                                    id: Date.now(),
+                                    type: insight.severity_score >= 9 ? 'critical' : 'high',
+                                    title: `${insight.disaster_type} Alert`,
+                                    message: `Severity: ${insight.severity_score}/10`,
+                                    location: insight.location || 'Location unknown',
+                                    timestamp: new Date()
+                                };
+                                
+                                setNotifications(prev => [notification, ...prev.slice(0, 4)]);
+                                
+                                // Auto-remove after 10 seconds
+                                setTimeout(() => {
+                                    setNotifications(prev => prev.filter(n => n.id !== notification.id));
+                                }, 10000);
+                            }
+                        } else if (message.type === 'dashboard_update' || message.type === 'initial_data') {
+                            setDashboardData(message.data);
+                            setLastUpdate(new Date());
+                        }
+                    };
+                    
+                    wsRef.current.onclose = () => {
+                        console.log('WebSocket disconnected');
+                        setIsConnected(false);
+                        // Attempt to reconnect after 5 seconds
+                        setTimeout(connectWebSocket, 5000);
+                    };
+                    
+                    wsRef.current.onerror = (error) => {
+                        console.error('WebSocket error:', error);
+                        setIsConnected(false);
+                    };
+                } catch (error) {
+                    console.error('WebSocket connection failed:', error);
+                    setIsConnected(false);
+                    setTimeout(connectWebSocket, 5000);
+                }
+            }, []);
+            
+            // Fetch initial data
+            const fetchDashboardData = useCallback(async () => {
+                try {
+                    const response = await fetch('http://127.0.0.1:8000/dashboard-data');
+                    if (response.ok) {
+                        const data = await response.json();
+                        setDashboardData(data);
+                        setLastUpdate(new Date());
+                        setApiConnected(true);
+                        console.log('Dashboard data loaded:', data);
+                    } else {
+                        console.error('Dashboard data fetch failed:', response.status);
+                        setApiConnected(false);
+                    }
+                } catch (error) {
+                    console.error('Error fetching dashboard data:', error);
+                    setApiConnected(false);
+                }
+            }, []);
+            
+            useEffect(() => {
+                fetchDashboardData();
+                fetchSystemStatus();
+                connectWebSocket();
+                
+                // Fetch data every 30 seconds as fallback
+                const dataInterval = setInterval(fetchDashboardData, 30000);
+                const statusInterval = setInterval(fetchSystemStatus, 60000);
+                
+                return () => {
+                    clearInterval(dataInterval);
+                    clearInterval(statusInterval);
+                    if (wsRef.current) {
+                        wsRef.current.close();
+                    }
+                };
+            }, [fetchDashboardData, fetchSystemStatus, connectWebSocket]);
+            
+            // Process data for charts
+            const disasterTrendData = Object.entries(dashboardData.disaster_trends || {}).map(([name, data]) => ({
+                name: name.length > 20 ? name.substring(0, 20) + '...' : name,
+                count: data.count,
+                avg_severity: data.avg_severity
+            }));
+            
+            const locationData = Object.entries(dashboardData.location_data || {}).slice(0, 10).map(([name, data]) => ({
+                name: name.length > 15 ? name.substring(0, 15) + '...' : name,
+                count: data.count
+            }));
+            
+            const sentimentData = (dashboardData.sentiment_timeline || []).map(item => ({
+                hour: item.hour,
+                avg_sentiment: item.avg_sentiment,
+                incident_count: item.incident_count
+            }));
+            
+            const removeNotification = (id) => {
+                setNotifications(prev => prev.filter(n => n.id !== id));
+            };
+            
+            return (
+                <div className="min-h-screen bg-gray-50">
+                    <SystemStatus 
+                        status={systemStatus}
+                        lastUpdate={lastUpdate}
+                        apiConnected={apiConnected}
+                        wsConnected={isConnected}
+                        debugMode={debugMode}
+                    />
+                    
+                    <NotificationSystem 
+                        notifications={notifications} 
+                        onRemove={removeNotification} 
+                    />
+                    
+                    {/* Header */}
+                    <header className="bg-gradient-to-r from-blue-600 via-purple-600 to-indigo-600 text-white p-6 shadow-lg">
+                        <div className="max-w-7xl mx-auto">
+                            <h1 className="text-4xl font-bold mb-2">🌍 Global Disaster Management Dashboard</h1>
+                            <div className="flex items-center justify-between">
+                                <p className="text-blue-100">Real-time monitoring and advanced analytics</p>
+                                <div className="flex items-center space-x-4">
+                                    <span className="text-sm">
+                                        Last updated: {lastUpdate ? lastUpdate.toLocaleTimeString() : 'Never'}
+                                    </span>
+                                    <div className="flex items-center space-x-2">
+                                        <span className="text-sm">API:</span>
+                                        <span className={`w-3 h-3 rounded-full ${apiConnected ? 'bg-green-400' : 'bg-red-400'}`}></span>
+                                        <span className="text-sm">WS:</span>
+                                        <span className={`w-3 h-3 rounded-full ${isConnected ? 'bg-green-400' : 'bg-red-400'} realtime-indicator`}></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </header>
+                    
+                    {/* Connection Status Banner */}
+                    {(!apiConnected || !isConnected) && (
+                        <div className="bg-yellow-100 border-l-4 border-yellow-500 text-yellow-700 p-4">
+                            <div className="max-w-7xl mx-auto">
+                                <p className="font-medium">System Status:</p>
+                                <ul className="list-disc list-inside text-sm">
+                                    {!apiConnected && <li>API server not responding - check if main.py is running on port 8000</li>}
+                                    {!isConnected && <li>WebSocket disconnected - real-time updates disabled</li>}
+                                </ul>
+                            </div>
+                        </div>
+                    )}
+                    
+                    {/* Main Content */}
+                    <main className="max-w-7xl mx-auto p-6">
+                        {/* Live Stats */}
+                        <LiveStatsCard 
+                            stats={dashboardData.current_stats || {}} 
+                            isConnected={isConnected}
+                            systemStatus={systemStatus}
+                        />
+                        
+                        {/* Tab Navigation */}
+                        <TabNavigation 
+                            activeTab={activeTab}
+                            onTabChange={setActiveTab}
+                        />
+                        
+                        {/* Overview Tab */}
+                        {activeTab === 'overview' && (
+                            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+                                <RealTimeChart
+                                    title="Sentiment Timeline"
+                                    data={sentimentData}
+                                    type="line"
+                                    icon="📈"
+                                />
+                                
+                                <RealTimeChart
+                                    title="Disaster Types"
+                                    data={disasterTrendData}
+                                    type="doughnut"
+                                    icon="🌪️"
+                                />
+                                
+                                <RealTimeChart
+                                    title="Top Affected Locations"
+                                    data={locationData}
+                                    type="bar"
+                                    icon="🗺️"
+                                />
+                                
+                                <RecentIncidentsFeed insights={dashboardData.recent_insights} />
+                            </div>
+                        )}
+                        
+                        {/* Advanced Analytics Tab */}
+                        {activeTab === 'advanced' && (
+                            <div className="analytics-grid mb-6">
+                                <ChoroplethMap data={dashboardData.advanced_analytics?.choropleth_data || []} />
+                                <RadarChart data={dashboardData.advanced_analytics?.radar_data || []} />
+                                <WordCloud data={dashboardData.advanced_analytics?.word_cloud_data || []} />
+                                <StreamGraph data={dashboardData.advanced_analytics?.stream_data || []} />
+                            </div>
+                        )}
+                        
+                        {/* Debug Panel */}
+                        <div className="fixed bottom-4 right-4">
+                            <button 
+                                onClick={() => setDebugMode(!debugMode)}
+                                className="bg-gray-600 text-white px-3 py-1 rounded text-sm"
+                            >
+                                {debugMode ? 'Hide Debug' : 'Show Debug'}
+                            </button>
+                        </div>
+                        
+                        {debugMode && (
+                            <div className="fixed bottom-16 right-4 bg-white p-4 rounded-lg shadow-lg max-w-md">
+                                <h4 className="font-semibold mb-2">Debug Information</h4>
+                                <div className="debug-info">
+                                    <strong>Data Status:</strong><br/>
+                                    Recent Insights: {dashboardData.recent_insights?.length || 0}<br/>
+                                    Choropleth Points: {dashboardData.advanced_analytics?.choropleth_data?.length || 0}<br/>
+                                    Radar Items: {dashboardData.advanced_analytics?.radar_data?.length || 0}<br/>
+                                    Words: {dashboardData.advanced_analytics?.word_cloud_data?.length || 0}<br/>
+                                    Stream Series: {dashboardData.advanced_analytics?.stream_data?.length || 0}
+                                </div>
+                            </div>
+                        )}
+                        
+                        {/* Footer */}
+                        <div className="text-center text-gray-500 text-sm mt-8">
+                            <p>Global Disaster Management System - Advanced Analytics Enabled</p>
+                            <p>
+                                Updates every 30 seconds • 
+                                API: {apiConnected ? '🟢 Connected' : '🔴 Disconnected'} • 
+                                WebSocket: {isConnected ? '🟢 Connected' : '🔴 Disconnected'}
+                            </p>
+                            {systemStatus.database_insights > 0 && (
+                                <p>Database contains {systemStatus.database_insights} insights from {systemStatus.database_posts} posts</p>
+                            )}
+                        </div>
+                    </main>
+                </div>
+            );
+        };
+        
+        // Render the dashboard
+        ReactDOM.render(<Dashboard />, document.getElementById('root'));
+    </script>
+</body>
+</html>

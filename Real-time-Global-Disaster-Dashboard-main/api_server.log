@@ -1,0 +1,1748 @@
+2025-08-26 14:48:50,419 - __main__ - INFO - Starting Global Disaster Management API Server...
+2025-08-26 14:48:50,589 - __main__ - INFO - Starting API server background tasks...
+2025-08-26 14:49:23,331 - __main__ - INFO - Received new insight: Mass Violence in Koddiga
+2025-08-26 14:49:32,036 - __main__ - INFO - Received new insight: Environmental Contamination in Spain
+2025-08-26 14:49:36,151 - __main__ - INFO - Received new insight: Storm in None
+2025-08-26 14:49:38,231 - __main__ - INFO - Received new insight: Urgent Situation in Delhi
+2025-08-26 14:49:40,298 - __main__ - INFO - Received new insight: Violence in Australia
+2025-08-26 14:49:42,920 - __main__ - INFO - Received new insight: Urgent Situation in Toronto
+2025-08-26 14:49:50,301 - __main__ - INFO - New WebSocket connection. Total: 1
+2025-08-26 14:49:50,624 - __main__ - INFO - Received new insight: Fire in None
+2025-08-26 14:49:51,217 - __main__ - INFO - Received new insight: Storm in None
+2025-08-26 14:49:51,794 - __main__ - INFO - Received new insight: Drought in None
+2025-08-26 14:49:57,487 - __main__ - INFO - Received new insight: Property Damage in None
+2025-08-26 14:50:05,728 - __main__ - INFO - Received new insight: Emergency Response in Mumbai
+2025-08-26 14:50:07,395 - __main__ - INFO - Received new insight: Crisis in Ethiopia
+2025-08-26 14:50:12,926 - __main__ - INFO - Received new insight: Emergency in NY
+2025-08-26 14:50:14,555 - __main__ - INFO - Received new insight: Violence in Australia
+2025-08-26 14:50:17,150 - __main__ - INFO - Received new insight: Cyber Attack in None
+2025-08-26 14:50:20,263 - __main__ - INFO - Received new insight: Flood in India
+2025-08-26 14:50:34,794 - __main__ - INFO - Received new insight: Disaster in None
+2025-08-26 14:50:36,406 - __main__ - INFO - Received new insight: Nuclear Accident in Russia
+2025-08-26 14:50:41,086 - __main__ - INFO - Received new insight: Structural Collapse in Paris
+2025-08-26 14:50:41,764 - __main__ - INFO - Received new insight: Violence in None
+2025-08-26 14:50:47,444 - __main__ - INFO - Received new insight: Toxic Exposure in None
+2025-08-26 14:50:51,115 - __main__ - INFO - Received new insight: Disease Outbreak in None
+2025-08-26 14:50:55,273 - __main__ - INFO - Received new insight: Storm in None
+2025-08-26 14:50:58,964 - __main__ - INFO - Received new insight: Violence in None
+2025-08-26 14:51:02,660 - __main__ - INFO - Received new insight: Emergency in None
+2025-08-26 14:51:03,264 - __main__ - INFO - Received new insight: Disaster in None
+2025-08-26 14:52:20,342 - __main__ - INFO - WebSocket disconnected. Total: 0
+2025-08-26 17:28:54,393 - __main__ - INFO - Starting Global Disaster Management API Server with Advanced Analytics...
+2025-08-26 17:28:54,510 - __main__ - INFO - Starting API server background tasks...
+2025-08-26 17:28:54,510 - __main__ - INFO - Advanced analytics features enabled
+2025-08-26 17:29:17,322 - __main__ - INFO - Received new insight: Violence in None
+2025-08-26 17:29:17,337 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:29:17,343 - __main__ - INFO - Dashboard data generated with 13 countries, 10 radar series, 23 words, 10 stream series
+2025-08-26 17:29:23,503 - __main__ - INFO - Received new insight: Terrorism in Hyderabad
+2025-08-26 17:29:23,512 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:29:23,517 - __main__ - INFO - Dashboard data generated with 13 countries, 10 radar series, 23 words, 10 stream series
+2025-08-26 17:29:27,128 - __main__ - INFO - Received new insight: Violence in New AI
+2025-08-26 17:29:27,147 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:29:27,160 - __main__ - INFO - Dashboard data generated with 13 countries, 10 radar series, 23 words, 10 stream series
+2025-08-26 17:29:31,854 - __main__ - INFO - New WebSocket connection. Total: 1
+2025-08-26 17:29:31,863 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:29:31,877 - __main__ - INFO - Dashboard data generated with 13 countries, 10 radar series, 23 words, 10 stream series
+2025-08-26 17:29:31,892 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:29:31,905 - __main__ - INFO - Dashboard data generated with 13 countries, 10 radar series, 23 words, 10 stream series
+2025-08-26 17:29:34,925 - __main__ - INFO - Received new insight: Urgent Situation in None
+2025-08-26 17:29:34,941 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:29:34,957 - __main__ - INFO - Dashboard data generated with 13 countries, 10 radar series, 23 words, 10 stream series
+2025-08-26 17:29:36,025 - __main__ - INFO - Received new insight: Urgent Situation in Paina
+2025-08-26 17:29:36,062 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:29:36,072 - __main__ - INFO - Dashboard data generated with 13 countries, 10 radar series, 23 words, 10 stream series
+2025-08-26 17:29:45,322 - __main__ - INFO - Received new insight: Emergency in None
+2025-08-26 17:29:45,354 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:29:45,392 - __main__ - INFO - Dashboard data generated with 13 countries, 10 radar series, 23 words, 10 stream series
+2025-08-26 17:29:47,492 - __main__ - INFO - Received new insight: Fire in None
+2025-08-26 17:29:47,525 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:29:47,542 - __main__ - INFO - Dashboard data generated with 13 countries, 10 radar series, 23 words, 10 stream series
+2025-08-26 17:29:48,721 - __main__ - INFO - Received new insight: Urgent Situation in None
+2025-08-26 17:29:48,739 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:29:48,754 - __main__ - INFO - Dashboard data generated with 13 countries, 10 radar series, 23 words, 10 stream series
+2025-08-26 17:29:49,372 - __main__ - INFO - Received new insight: Bombing in Bombay
+2025-08-26 17:29:49,396 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:29:49,412 - __main__ - INFO - Dashboard data generated with 13 countries, 10 radar series, 23 words, 10 stream series
+2025-08-26 17:29:54,561 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:29:54,576 - __main__ - INFO - Dashboard data generated with 13 countries, 10 radar series, 23 words, 10 stream series
+2025-08-26 17:30:00,252 - __main__ - INFO - Received new insight: Emergency in London
+2025-08-26 17:30:00,290 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:30:00,297 - __main__ - INFO - Dashboard data generated with 13 countries, 10 radar series, 23 words, 10 stream series
+2025-08-26 17:30:01,874 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:30:01,887 - __main__ - INFO - Dashboard data generated with 13 countries, 10 radar series, 23 words, 10 stream series
+2025-08-26 17:30:18,374 - __main__ - INFO - Received new insight: Crisis in London
+2025-08-26 17:30:18,400 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:30:18,414 - __main__ - INFO - Dashboard data generated with 13 countries, 10 radar series, 23 words, 10 stream series
+2025-08-26 17:30:22,079 - __main__ - INFO - Received new insight: Alert in None
+2025-08-26 17:30:22,107 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:30:22,115 - __main__ - INFO - Dashboard data generated with 13 countries, 10 radar series, 23 words, 10 stream series
+2025-08-26 17:30:23,205 - __main__ - INFO - Received new insight: Fire in None
+2025-08-26 17:30:23,221 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:30:23,237 - __main__ - INFO - Dashboard data generated with 13 countries, 10 radar series, 24 words, 10 stream series
+2025-08-26 17:30:24,356 - __main__ - INFO - Received new insight: Flood in None
+2025-08-26 17:30:24,373 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:30:24,389 - __main__ - INFO - Dashboard data generated with 13 countries, 10 radar series, 24 words, 10 stream series
+2025-08-26 17:30:24,567 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:30:24,583 - __main__ - INFO - Dashboard data generated with 13 countries, 10 radar series, 24 words, 10 stream series
+2025-08-26 17:30:31,873 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:30:31,889 - __main__ - INFO - Dashboard data generated with 13 countries, 10 radar series, 24 words, 10 stream series
+2025-08-26 17:30:33,154 - __main__ - INFO - Received new insight: Flood in None
+2025-08-26 17:30:33,170 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:30:33,188 - __main__ - INFO - Dashboard data generated with 13 countries, 10 radar series, 24 words, 10 stream series
+2025-08-26 17:30:34,800 - __main__ - INFO - Received new insight: Property Damage in US
+2025-08-26 17:30:34,818 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:30:34,835 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:30:35,597 - __main__ - INFO - Received new insight: Property Damage in Reddit
+2025-08-26 17:30:35,618 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:30:35,640 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:30:36,301 - __main__ - INFO - Received new insight: Developing Situation in Germany
+2025-08-26 17:30:36,317 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:30:36,353 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:30:39,469 - __main__ - INFO - Received new insight: Mass Casualty Event in Ireland
+2025-08-26 17:30:39,486 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:30:39,502 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:30:44,769 - __main__ - INFO - Received new insight: Toxic Exposure in Kingsland
+2025-08-26 17:30:44,786 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:30:44,803 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:30:47,429 - __main__ - INFO - Received new insight: Emergency in None
+2025-08-26 17:30:47,446 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:30:47,463 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:30:53,631 - __main__ - INFO - Received new insight: Chemical Accident in None
+2025-08-26 17:30:53,646 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:30:53,663 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:30:54,569 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:30:54,585 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:30:59,924 - __main__ - INFO - Received new insight: Structural Collapse in Sydney
+2025-08-26 17:30:59,968 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:30:59,985 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:31:01,873 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:31:01,892 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:31:24,578 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:31:24,578 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:31:24,578 - __main__ - INFO - WebSocket disconnected. Total: 0
+2025-08-26 17:31:31,877 - __main__ - ERROR - WebSocket error: Cannot call "send" once a close message has been sent.
+2025-08-26 17:31:31,878 - __main__ - INFO - WebSocket disconnected. Total: 0
+2025-08-26 17:33:27,222 - __main__ - INFO - Starting Global Disaster Management API Server with Advanced Analytics...
+2025-08-26 17:33:27,246 - __main__ - INFO - Starting API server background tasks...
+2025-08-26 17:33:27,246 - __main__ - INFO - Advanced analytics features enabled
+2025-08-26 17:33:27,770 - __main__ - INFO - New WebSocket connection. Total: 1
+2025-08-26 17:33:27,770 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:33:27,785 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 17:33:27,787 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 17:33:27,791 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:33:55,585 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:33:55,589 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 17:33:55,594 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 17:33:55,595 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:33:57,246 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:33:57,246 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 17:33:57,257 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 17:33:57,257 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:33:59,051 - __main__ - INFO - New WebSocket connection. Total: 2
+2025-08-26 17:33:59,055 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:33:59,058 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 17:33:59,061 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 17:33:59,062 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:33:59,066 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:33:59,069 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 17:33:59,072 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 17:33:59,073 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:34:27,282 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:34:27,282 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 17:34:27,298 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 17:34:27,303 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:34:27,305 - __main__ - INFO - WebSocket disconnected. Total: 1
+2025-08-26 17:34:27,818 - __main__ - ERROR - WebSocket error: Cannot call "send" once a close message has been sent.
+2025-08-26 17:34:27,818 - __main__ - INFO - WebSocket disconnected. Total: 1
+2025-08-26 17:34:29,041 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:34:29,053 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 17:34:29,057 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 17:34:29,057 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:34:57,320 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:34:57,320 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 17:34:57,341 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 17:34:57,342 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:34:57,343 - __main__ - INFO - WebSocket disconnected. Total: 0
+2025-08-26 17:34:59,069 - __main__ - ERROR - WebSocket error: Cannot call "send" once a close message has been sent.
+2025-08-26 17:34:59,069 - __main__ - INFO - WebSocket disconnected. Total: 0
+2025-08-26 17:46:24,797 - __main__ - INFO - Starting Global Disaster Management API Server with Advanced Analytics...
+2025-08-26 17:46:24,834 - __main__ - INFO - Starting API server background tasks...
+2025-08-26 17:46:24,834 - __main__ - INFO - Advanced analytics features enabled
+2025-08-26 17:46:32,659 - __main__ - INFO - New WebSocket connection. Total: 1
+2025-08-26 17:46:32,670 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:46:32,674 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 17:46:32,677 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 17:46:32,679 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:46:46,152 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:46:46,154 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 17:46:46,154 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 17:46:46,164 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:46:48,868 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:46:48,874 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 17:46:48,879 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 17:46:48,881 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:46:48,895 - __main__ - INFO - New WebSocket connection. Total: 2
+2025-08-26 17:46:48,909 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:46:48,911 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 17:46:48,913 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 17:46:48,913 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:46:54,842 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:46:54,842 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 17:46:54,857 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 17:46:54,857 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:46:54,857 - __main__ - INFO - WebSocket disconnected. Total: 1
+2025-08-26 17:47:02,687 - __main__ - ERROR - WebSocket error: Cannot call "send" once a close message has been sent.
+2025-08-26 17:47:02,687 - __main__ - INFO - WebSocket disconnected. Total: 1
+2025-08-26 17:47:18,858 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:47:18,876 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 17:47:18,876 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 17:47:18,891 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:47:24,888 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:47:24,888 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 17:47:24,903 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 17:47:24,903 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:47:48,889 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:47:48,895 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 17:47:48,901 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 17:47:48,904 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:47:54,898 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:47:54,904 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 17:47:54,908 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 17:47:54,908 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:48:18,884 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:48:18,888 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 17:48:18,896 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 17:48:18,899 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:48:24,900 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:48:24,906 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 17:48:24,913 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 17:48:24,913 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:48:49,746 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:48:49,746 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 17:48:49,762 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 17:48:49,762 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:48:54,898 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:48:54,902 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 17:48:54,904 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 17:48:54,905 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:49:18,887 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:49:18,894 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 17:49:18,901 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 17:49:18,904 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:49:24,903 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:49:24,919 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 17:49:24,930 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 17:49:24,932 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:49:48,864 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:49:48,878 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 17:49:48,878 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 17:49:48,894 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:49:54,945 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:49:54,945 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 17:49:54,961 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 17:49:54,961 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:50:18,867 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:50:18,876 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 17:50:18,886 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 17:50:18,891 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:50:24,974 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 17:50:24,989 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 17:50:24,989 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 17:50:25,005 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 17:50:48,902 - __main__ - INFO - WebSocket disconnected. Total: 0
+2025-08-26 22:06:58,066 - __main__ - INFO - Starting Global Disaster Management API Server with Advanced Analytics...
+2025-08-26 22:06:58,192 - __main__ - INFO - Starting API server background tasks...
+2025-08-26 22:06:58,192 - __main__ - INFO - Advanced analytics features enabled
+2025-08-26 22:06:58,366 - __main__ - INFO - New WebSocket connection. Total: 1
+2025-08-26 22:06:58,379 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:06:58,386 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 22:06:58,389 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 22:06:58,394 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 22:07:13,126 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:07:13,126 - __main__ - INFO - Found 115 text records for word cloud
+2025-08-26 22:07:13,126 - __main__ - INFO - Generated 25 words for word cloud
+2025-08-26 22:07:13,126 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 25 words, 10 stream series
+2025-08-26 22:07:13,349 - __main__ - INFO - Received new insight: Alert in None
+2025-08-26 22:07:13,349 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:07:13,363 - __main__ - INFO - Found 116 text records for word cloud
+2025-08-26 22:07:13,366 - __main__ - INFO - Generated 26 words for word cloud
+2025-08-26 22:07:13,367 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 26 words, 10 stream series
+2025-08-26 22:07:23,768 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:07:23,772 - __main__ - INFO - Found 116 text records for word cloud
+2025-08-26 22:07:23,777 - __main__ - INFO - Generated 26 words for word cloud
+2025-08-26 22:07:23,779 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 26 words, 10 stream series
+2025-08-26 22:07:27,304 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:07:27,313 - __main__ - INFO - Found 116 text records for word cloud
+2025-08-26 22:07:27,318 - __main__ - INFO - Generated 26 words for word cloud
+2025-08-26 22:07:27,319 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 26 words, 10 stream series
+2025-08-26 22:07:27,334 - __main__ - INFO - New WebSocket connection. Total: 2
+2025-08-26 22:07:27,335 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:07:27,338 - __main__ - INFO - Found 116 text records for word cloud
+2025-08-26 22:07:27,341 - __main__ - INFO - Generated 26 words for word cloud
+2025-08-26 22:07:27,342 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 26 words, 10 stream series
+2025-08-26 22:07:28,131 - __main__ - INFO - Received new insight: Violence in None
+2025-08-26 22:07:28,131 - __main__ - INFO - WebSocket disconnected. Total: 1
+2025-08-26 22:07:28,148 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:07:28,165 - __main__ - INFO - Found 117 text records for word cloud
+2025-08-26 22:07:28,181 - __main__ - INFO - Generated 26 words for word cloud
+2025-08-26 22:07:28,184 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 26 words, 10 stream series
+2025-08-26 22:07:28,205 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:07:28,208 - __main__ - INFO - Found 117 text records for word cloud
+2025-08-26 22:07:28,222 - __main__ - INFO - Generated 26 words for word cloud
+2025-08-26 22:07:28,224 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 26 words, 10 stream series
+2025-08-26 22:07:28,412 - __main__ - ERROR - WebSocket error: Cannot call "send" once a close message has been sent.
+2025-08-26 22:07:28,413 - __main__ - INFO - WebSocket disconnected. Total: 1
+2025-08-26 22:07:45,226 - __main__ - INFO - Received new insight: Structural Collapse in None
+2025-08-26 22:07:45,248 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:07:45,254 - __main__ - INFO - Found 118 text records for word cloud
+2025-08-26 22:07:45,262 - __main__ - INFO - Generated 27 words for word cloud
+2025-08-26 22:07:45,264 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 27 words, 10 stream series
+2025-08-26 22:07:53,456 - __main__ - INFO - Received new insight: Hurricane in n’t
+2025-08-26 22:07:53,489 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:07:53,497 - __main__ - INFO - Found 119 text records for word cloud
+2025-08-26 22:07:53,503 - __main__ - INFO - Generated 27 words for word cloud
+2025-08-26 22:07:53,507 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 27 words, 10 stream series
+2025-08-26 22:07:54,086 - __main__ - INFO - Received new insight: Crisis in None
+2025-08-26 22:07:54,104 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:07:54,104 - __main__ - INFO - Found 120 text records for word cloud
+2025-08-26 22:07:54,120 - __main__ - INFO - Generated 27 words for word cloud
+2025-08-26 22:07:54,120 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 27 words, 10 stream series
+2025-08-26 22:07:55,186 - __main__ - INFO - Received new insight: Tornado in None
+2025-08-26 22:07:55,220 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:07:55,220 - __main__ - INFO - Found 121 text records for word cloud
+2025-08-26 22:07:55,241 - __main__ - INFO - Generated 27 words for word cloud
+2025-08-26 22:07:55,241 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 27 words, 10 stream series
+2025-08-26 22:07:55,823 - __main__ - INFO - Received new insight: Violence in New Hampshire
+2025-08-26 22:07:55,856 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:07:55,861 - __main__ - INFO - Found 122 text records for word cloud
+2025-08-26 22:07:55,872 - __main__ - INFO - Generated 27 words for word cloud
+2025-08-26 22:07:55,873 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 27 words, 10 stream series
+2025-08-26 22:07:57,285 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:07:57,285 - __main__ - INFO - Found 122 text records for word cloud
+2025-08-26 22:07:57,301 - __main__ - INFO - Generated 27 words for word cloud
+2025-08-26 22:07:57,301 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 27 words, 10 stream series
+2025-08-26 22:07:58,237 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:07:58,237 - __main__ - INFO - Found 122 text records for word cloud
+2025-08-26 22:07:58,251 - __main__ - INFO - Generated 27 words for word cloud
+2025-08-26 22:07:58,253 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 27 words, 10 stream series
+2025-08-26 22:08:11,024 - __main__ - INFO - Received new insight: Drought in UK
+2025-08-26 22:08:11,058 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:08:11,073 - __main__ - INFO - Found 123 text records for word cloud
+2025-08-26 22:08:11,073 - __main__ - INFO - Generated 28 words for word cloud
+2025-08-26 22:08:11,073 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 28 words, 10 stream series
+2025-08-26 22:08:12,743 - __main__ - INFO - Received new insight: Storm in Pacific basin
+2025-08-26 22:08:12,759 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:08:12,759 - __main__ - INFO - Found 124 text records for word cloud
+2025-08-26 22:08:12,775 - __main__ - INFO - Generated 28 words for word cloud
+2025-08-26 22:08:12,775 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 28 words, 10 stream series
+2025-08-26 22:08:13,947 - __main__ - INFO - Received new insight: Toxic Exposure in None
+2025-08-26 22:08:13,978 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:08:13,981 - __main__ - INFO - Found 125 text records for word cloud
+2025-08-26 22:08:13,995 - __main__ - INFO - Generated 28 words for word cloud
+2025-08-26 22:08:13,998 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 28 words, 10 stream series
+2025-08-26 22:08:19,927 - __main__ - INFO - Received new insight: Structural Collapse in None
+2025-08-26 22:08:19,945 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:08:19,952 - __main__ - INFO - Found 126 text records for word cloud
+2025-08-26 22:08:19,961 - __main__ - INFO - Generated 28 words for word cloud
+2025-08-26 22:08:19,961 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 28 words, 10 stream series
+2025-08-26 22:08:22,554 - __main__ - INFO - Received new insight: Hurricane in None
+2025-08-26 22:08:22,577 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:08:22,577 - __main__ - INFO - Found 127 text records for word cloud
+2025-08-26 22:08:22,590 - __main__ - INFO - Generated 29 words for word cloud
+2025-08-26 22:08:22,590 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 29 words, 10 stream series
+2025-08-26 22:08:25,190 - __main__ - INFO - Received new insight: Heatwave in None
+2025-08-26 22:08:25,205 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:08:25,221 - __main__ - INFO - Found 128 text records for word cloud
+2025-08-26 22:08:25,222 - __main__ - INFO - Generated 30 words for word cloud
+2025-08-26 22:08:25,222 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 30 words, 10 stream series
+2025-08-26 22:08:27,294 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:08:27,298 - __main__ - INFO - Found 128 text records for word cloud
+2025-08-26 22:08:27,305 - __main__ - INFO - Generated 30 words for word cloud
+2025-08-26 22:08:27,307 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 30 words, 10 stream series
+2025-08-26 22:08:27,394 - __main__ - INFO - Received new insight: Mass Violence in Vegas
+2025-08-26 22:08:27,465 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:08:27,476 - __main__ - INFO - Found 129 text records for word cloud
+2025-08-26 22:08:27,504 - __main__ - INFO - Generated 30 words for word cloud
+2025-08-26 22:08:27,504 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 30 words, 10 stream series
+2025-08-26 22:08:28,264 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:08:28,274 - __main__ - INFO - Found 129 text records for word cloud
+2025-08-26 22:08:28,291 - __main__ - INFO - Generated 30 words for word cloud
+2025-08-26 22:08:28,298 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 30 words, 10 stream series
+2025-08-26 22:08:32,154 - __main__ - INFO - Received new insight: Mass Casualty Event in None
+2025-08-26 22:08:32,170 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:08:32,181 - __main__ - INFO - Found 130 text records for word cloud
+2025-08-26 22:08:32,186 - __main__ - INFO - Generated 30 words for word cloud
+2025-08-26 22:08:32,186 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 30 words, 10 stream series
+2025-08-26 22:08:35,300 - __main__ - INFO - Received new insight: Warning in None
+2025-08-26 22:08:35,317 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:08:35,331 - __main__ - INFO - Found 131 text records for word cloud
+2025-08-26 22:08:35,331 - __main__ - INFO - Generated 30 words for word cloud
+2025-08-26 22:08:35,331 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 30 words, 10 stream series
+2025-08-26 22:08:35,937 - __main__ - INFO - Received new insight: Warning in Cleveland
+2025-08-26 22:08:35,953 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:08:35,954 - __main__ - INFO - Found 132 text records for word cloud
+2025-08-26 22:08:35,970 - __main__ - INFO - Generated 30 words for word cloud
+2025-08-26 22:08:35,972 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 30 words, 10 stream series
+2025-08-26 22:08:39,645 - __main__ - INFO - Received new insight: Breaking News in None
+2025-08-26 22:08:39,677 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:08:39,693 - __main__ - INFO - Found 133 text records for word cloud
+2025-08-26 22:08:39,701 - __main__ - INFO - Generated 30 words for word cloud
+2025-08-26 22:08:39,701 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 30 words, 10 stream series
+2025-08-26 22:08:40,369 - __main__ - INFO - Received new insight: Terrorism in None
+2025-08-26 22:08:40,392 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:08:40,399 - __main__ - INFO - Found 134 text records for word cloud
+2025-08-26 22:08:40,404 - __main__ - INFO - Generated 30 words for word cloud
+2025-08-26 22:08:40,404 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 30 words, 10 stream series
+2025-08-26 22:08:46,607 - __main__ - INFO - Received new insight: Mass Casualty Event in UK
+2025-08-26 22:08:46,628 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:08:46,638 - __main__ - INFO - Found 135 text records for word cloud
+2025-08-26 22:08:46,638 - __main__ - INFO - Generated 30 words for word cloud
+2025-08-26 22:08:46,655 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 30 words, 10 stream series
+2025-08-26 22:08:54,357 - __main__ - INFO - Received new insight: Hurricane in None
+2025-08-26 22:08:54,386 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:08:54,393 - __main__ - INFO - Found 136 text records for word cloud
+2025-08-26 22:08:54,402 - __main__ - INFO - Generated 30 words for word cloud
+2025-08-26 22:08:54,402 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 30 words, 10 stream series
+2025-08-26 22:08:57,277 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:08:57,293 - __main__ - INFO - Found 136 text records for word cloud
+2025-08-26 22:08:57,301 - __main__ - INFO - Generated 30 words for word cloud
+2025-08-26 22:08:57,303 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 30 words, 10 stream series
+2025-08-26 22:08:58,311 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:08:58,311 - __main__ - INFO - Found 136 text records for word cloud
+2025-08-26 22:08:58,330 - __main__ - INFO - Generated 30 words for word cloud
+2025-08-26 22:08:58,334 - __main__ - INFO - Dashboard data generated with 14 countries, 10 radar series, 30 words, 10 stream series
+2025-08-26 22:08:59,057 - __main__ - INFO - Received new insight: Cyber Attack in Amsterdam
+2025-08-26 22:08:59,074 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:08:59,082 - __main__ - INFO - Found 137 text records for word cloud
+2025-08-26 22:08:59,091 - __main__ - INFO - Generated 30 words for word cloud
+2025-08-26 22:08:59,091 - __main__ - INFO - Dashboard data generated with 15 countries, 10 radar series, 30 words, 10 stream series
+2025-08-26 22:09:27,296 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:09:27,301 - __main__ - INFO - Found 137 text records for word cloud
+2025-08-26 22:09:27,308 - __main__ - INFO - Generated 30 words for word cloud
+2025-08-26 22:09:27,311 - __main__ - INFO - Dashboard data generated with 15 countries, 10 radar series, 30 words, 10 stream series
+2025-08-26 22:09:28,348 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:09:28,348 - __main__ - INFO - Found 137 text records for word cloud
+2025-08-26 22:09:28,363 - __main__ - INFO - Generated 30 words for word cloud
+2025-08-26 22:09:28,363 - __main__ - INFO - Dashboard data generated with 15 countries, 10 radar series, 30 words, 10 stream series
+2025-08-26 22:09:57,299 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:09:57,315 - __main__ - INFO - Found 137 text records for word cloud
+2025-08-26 22:09:57,315 - __main__ - INFO - Generated 30 words for word cloud
+2025-08-26 22:09:57,315 - __main__ - INFO - Dashboard data generated with 15 countries, 10 radar series, 30 words, 10 stream series
+2025-08-26 22:09:58,395 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:09:58,395 - __main__ - INFO - Found 137 text records for word cloud
+2025-08-26 22:09:58,411 - __main__ - INFO - Generated 30 words for word cloud
+2025-08-26 22:09:58,411 - __main__ - INFO - Dashboard data generated with 15 countries, 10 radar series, 30 words, 10 stream series
+2025-08-26 22:10:27,290 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:10:27,305 - __main__ - INFO - Found 137 text records for word cloud
+2025-08-26 22:10:27,314 - __main__ - INFO - Generated 30 words for word cloud
+2025-08-26 22:10:27,316 - __main__ - INFO - Dashboard data generated with 15 countries, 10 radar series, 30 words, 10 stream series
+2025-08-26 22:10:28,422 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:10:28,422 - __main__ - INFO - Found 137 text records for word cloud
+2025-08-26 22:10:28,438 - __main__ - INFO - Generated 30 words for word cloud
+2025-08-26 22:10:28,438 - __main__ - INFO - Dashboard data generated with 15 countries, 10 radar series, 30 words, 10 stream series
+2025-08-26 22:10:57,303 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:10:57,311 - __main__ - INFO - Found 137 text records for word cloud
+2025-08-26 22:10:57,321 - __main__ - INFO - Generated 30 words for word cloud
+2025-08-26 22:10:57,324 - __main__ - INFO - Dashboard data generated with 15 countries, 10 radar series, 30 words, 10 stream series
+2025-08-26 22:10:58,440 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:10:58,440 - __main__ - INFO - Found 137 text records for word cloud
+2025-08-26 22:10:58,455 - __main__ - INFO - Generated 30 words for word cloud
+2025-08-26 22:10:58,455 - __main__ - INFO - Dashboard data generated with 15 countries, 10 radar series, 30 words, 10 stream series
+2025-08-26 22:11:04,483 - __main__ - INFO - Received new insight: Emergency in Chicago
+2025-08-26 22:11:04,508 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:11:04,516 - __main__ - INFO - Found 138 text records for word cloud
+2025-08-26 22:11:04,524 - __main__ - INFO - Generated 31 words for word cloud
+2025-08-26 22:11:04,529 - __main__ - INFO - Dashboard data generated with 15 countries, 10 radar series, 31 words, 10 stream series
+2025-08-26 22:11:12,307 - __main__ - INFO - Received new insight: Breaking News in Texas
+2025-08-26 22:11:12,341 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:11:12,345 - __main__ - INFO - Found 139 text records for word cloud
+2025-08-26 22:11:12,356 - __main__ - INFO - Generated 31 words for word cloud
+2025-08-26 22:11:12,356 - __main__ - INFO - Dashboard data generated with 15 countries, 10 radar series, 31 words, 10 stream series
+2025-08-26 22:11:19,060 - __main__ - INFO - Received new insight: Nuclear Accident in Tokyo
+2025-08-26 22:11:19,079 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:11:19,087 - __main__ - INFO - Found 140 text records for word cloud
+2025-08-26 22:11:19,095 - __main__ - INFO - Generated 31 words for word cloud
+2025-08-26 22:11:19,095 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 31 words, 10 stream series
+2025-08-26 22:11:24,735 - __main__ - INFO - Received new insight: Violence in None
+2025-08-26 22:11:24,762 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:11:24,762 - __main__ - INFO - Found 141 text records for word cloud
+2025-08-26 22:11:24,780 - __main__ - INFO - Generated 31 words for word cloud
+2025-08-26 22:11:24,780 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 31 words, 10 stream series
+2025-08-26 22:11:26,468 - __main__ - INFO - Received new insight: Industrial Fire in Hamburg
+2025-08-26 22:11:26,491 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:11:26,491 - __main__ - INFO - Found 142 text records for word cloud
+2025-08-26 22:11:26,508 - __main__ - INFO - Generated 31 words for word cloud
+2025-08-26 22:11:26,510 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 31 words, 10 stream series
+2025-08-26 22:11:27,292 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:11:27,299 - __main__ - INFO - Found 142 text records for word cloud
+2025-08-26 22:11:27,314 - __main__ - INFO - Generated 31 words for word cloud
+2025-08-26 22:11:27,318 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 31 words, 10 stream series
+2025-08-26 22:11:28,092 - __main__ - INFO - Received new insight: Violence in Buffalo Bayou
+2025-08-26 22:11:28,110 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:11:28,116 - __main__ - INFO - Found 143 text records for word cloud
+2025-08-26 22:11:28,125 - __main__ - INFO - Generated 31 words for word cloud
+2025-08-26 22:11:28,125 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 31 words, 10 stream series
+2025-08-26 22:11:28,447 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:11:28,456 - __main__ - INFO - Found 143 text records for word cloud
+2025-08-26 22:11:28,465 - __main__ - INFO - Generated 31 words for word cloud
+2025-08-26 22:11:28,465 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 31 words, 10 stream series
+2025-08-26 22:11:30,346 - __main__ - INFO - Received new insight: Fire in Miami
+2025-08-26 22:11:30,369 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:11:30,378 - __main__ - INFO - Found 144 text records for word cloud
+2025-08-26 22:11:30,385 - __main__ - INFO - Generated 32 words for word cloud
+2025-08-26 22:11:30,385 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 32 words, 10 stream series
+2025-08-26 22:11:37,581 - __main__ - INFO - Received new insight: Storm in Arizona
+2025-08-26 22:11:37,594 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:11:37,609 - __main__ - INFO - Found 145 text records for word cloud
+2025-08-26 22:11:37,620 - __main__ - INFO - Generated 32 words for word cloud
+2025-08-26 22:11:37,623 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 32 words, 10 stream series
+2025-08-26 22:11:38,242 - __main__ - INFO - Received new insight: Emergency in None
+2025-08-26 22:11:38,265 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:11:38,274 - __main__ - INFO - Found 146 text records for word cloud
+2025-08-26 22:11:38,284 - __main__ - INFO - Generated 32 words for word cloud
+2025-08-26 22:11:38,287 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 32 words, 10 stream series
+2025-08-26 22:11:43,661 - __main__ - INFO - Received new insight: Mass Casualty Event in Texas
+2025-08-26 22:11:43,680 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:11:43,680 - __main__ - INFO - Found 147 text records for word cloud
+2025-08-26 22:11:43,688 - __main__ - INFO - Generated 37 words for word cloud
+2025-08-26 22:11:43,696 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 37 words, 10 stream series
+2025-08-26 22:11:46,316 - __main__ - INFO - Received new insight: Storm in None
+2025-08-26 22:11:46,329 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:11:46,348 - __main__ - INFO - Found 148 text records for word cloud
+2025-08-26 22:11:46,361 - __main__ - INFO - Generated 37 words for word cloud
+2025-08-26 22:11:46,361 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 37 words, 10 stream series
+2025-08-26 22:11:49,987 - __main__ - INFO - Received new insight: Crisis in Russia
+2025-08-26 22:11:50,005 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:11:50,019 - __main__ - INFO - Found 149 text records for word cloud
+2025-08-26 22:11:50,029 - __main__ - INFO - Generated 37 words for word cloud
+2025-08-26 22:11:50,029 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 37 words, 10 stream series
+2025-08-26 22:11:57,292 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:11:57,298 - __main__ - INFO - Found 149 text records for word cloud
+2025-08-26 22:11:57,306 - __main__ - INFO - Generated 37 words for word cloud
+2025-08-26 22:11:57,306 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 37 words, 10 stream series
+2025-08-26 22:11:58,204 - __main__ - INFO - Received new insight: Fire in North Vancouver
+2025-08-26 22:11:58,228 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:11:58,239 - __main__ - INFO - Found 150 text records for word cloud
+2025-08-26 22:11:58,251 - __main__ - INFO - Generated 37 words for word cloud
+2025-08-26 22:11:58,257 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 37 words, 10 stream series
+2025-08-26 22:11:58,466 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:11:58,469 - __main__ - INFO - Found 150 text records for word cloud
+2025-08-26 22:11:58,483 - __main__ - INFO - Generated 37 words for word cloud
+2025-08-26 22:11:58,486 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 37 words, 10 stream series
+2025-08-26 22:11:59,071 - __main__ - INFO - Received new insight: Violence in Brisbane
+2025-08-26 22:11:59,085 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:11:59,093 - __main__ - INFO - Found 151 text records for word cloud
+2025-08-26 22:11:59,104 - __main__ - INFO - Generated 37 words for word cloud
+2025-08-26 22:11:59,107 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 37 words, 10 stream series
+2025-08-26 22:12:00,776 - __main__ - INFO - Received new insight: Storm in Southwest
+2025-08-26 22:12:00,799 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:12:00,806 - __main__ - INFO - Found 152 text records for word cloud
+2025-08-26 22:12:00,814 - __main__ - INFO - Generated 38 words for word cloud
+2025-08-26 22:12:00,814 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 38 words, 10 stream series
+2025-08-26 22:12:04,033 - __main__ - INFO - Received new insight: Wildfire in Deschutes
+2025-08-26 22:12:04,049 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:12:04,049 - __main__ - INFO - Found 153 text records for word cloud
+2025-08-26 22:12:04,066 - __main__ - INFO - Generated 38 words for word cloud
+2025-08-26 22:12:04,066 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 38 words, 10 stream series
+2025-08-26 22:12:07,256 - __main__ - INFO - Received new insight: Mass Casualty Event in Texas
+2025-08-26 22:12:07,276 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:12:07,286 - __main__ - INFO - Found 154 text records for word cloud
+2025-08-26 22:12:07,296 - __main__ - INFO - Generated 38 words for word cloud
+2025-08-26 22:12:07,302 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 38 words, 10 stream series
+2025-08-26 22:12:07,936 - __main__ - INFO - Received new insight: Mass Casualty Event in Texas
+2025-08-26 22:12:07,956 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:12:07,964 - __main__ - INFO - Found 155 text records for word cloud
+2025-08-26 22:12:07,969 - __main__ - INFO - Generated 38 words for word cloud
+2025-08-26 22:12:07,976 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 38 words, 10 stream series
+2025-08-26 22:12:08,615 - __main__ - INFO - Received new insight: Mass Casualty Event in Texas
+2025-08-26 22:12:08,643 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:12:08,644 - __main__ - INFO - Found 156 text records for word cloud
+2025-08-26 22:12:08,663 - __main__ - INFO - Generated 38 words for word cloud
+2025-08-26 22:12:08,663 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 38 words, 10 stream series
+2025-08-26 22:12:09,292 - __main__ - INFO - Received new insight: Mass Casualty Event in Texas
+2025-08-26 22:12:09,316 - __main__ - INFO - Generating advanced analytics data...
+2025-08-26 22:12:09,323 - __main__ - INFO - Found 157 text records for word cloud
+2025-08-26 22:12:09,340 - __main__ - INFO - Generated 38 words for word cloud
+2025-08-26 22:12:09,340 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 38 words, 10 stream series
+2025-08-26 22:12:27,339 - __main__ - INFO - WebSocket disconnected. Total: 0
+2025-08-31 20:44:49,201 - __main__ - INFO - Starting Global Disaster Management API Server with Advanced Analytics...
+2025-08-31 20:44:49,324 - __main__ - INFO - Starting API server background tasks...
+2025-08-31 20:44:49,324 - __main__ - INFO - Advanced analytics features enabled
+2025-08-31 20:45:28,241 - __main__ - INFO - New WebSocket connection. Total: 1
+2025-08-31 20:45:28,269 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:45:28,281 - __main__ - INFO - Found 158 text records for word cloud
+2025-08-31 20:45:28,298 - __main__ - INFO - Generated 38 words for word cloud
+2025-08-31 20:45:28,303 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 38 words, 10 stream series
+2025-08-31 20:45:28,320 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:45:28,325 - __main__ - INFO - Found 158 text records for word cloud
+2025-08-31 20:45:28,337 - __main__ - INFO - Generated 38 words for word cloud
+2025-08-31 20:45:28,341 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 38 words, 10 stream series
+2025-08-31 20:45:40,639 - __main__ - INFO - New WebSocket connection. Total: 2
+2025-08-31 20:45:40,643 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:45:40,653 - __main__ - INFO - Found 158 text records for word cloud
+2025-08-31 20:45:40,661 - __main__ - INFO - Generated 38 words for word cloud
+2025-08-31 20:45:40,674 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 38 words, 10 stream series
+2025-08-31 20:45:40,683 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:45:40,690 - __main__ - INFO - Found 158 text records for word cloud
+2025-08-31 20:45:40,702 - __main__ - INFO - Generated 38 words for word cloud
+2025-08-31 20:45:40,702 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 38 words, 10 stream series
+2025-08-31 20:45:49,338 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:45:49,352 - __main__ - INFO - Found 158 text records for word cloud
+2025-08-31 20:45:49,364 - __main__ - INFO - Generated 38 words for word cloud
+2025-08-31 20:45:49,370 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 38 words, 10 stream series
+2025-08-31 20:45:49,372 - __main__ - INFO - WebSocket disconnected. Total: 1
+2025-08-31 20:45:58,327 - __main__ - ERROR - WebSocket error: Cannot call "send" once a close message has been sent.
+2025-08-31 20:45:58,327 - __main__ - INFO - WebSocket disconnected. Total: 1
+2025-08-31 20:46:11,245 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:46:11,261 - __main__ - INFO - Found 158 text records for word cloud
+2025-08-31 20:46:11,261 - __main__ - INFO - Generated 38 words for word cloud
+2025-08-31 20:46:11,261 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 38 words, 10 stream series
+2025-08-31 20:46:13,112 - __main__ - INFO - Received new insight: Hurricane in Dominican Republic
+2025-08-31 20:46:13,129 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:46:13,132 - __main__ - INFO - Found 159 text records for word cloud
+2025-08-31 20:46:13,141 - __main__ - INFO - Generated 40 words for word cloud
+2025-08-31 20:46:13,143 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 40 words, 10 stream series
+2025-08-31 20:46:13,676 - __main__ - INFO - Received new insight: Fire in None
+2025-08-31 20:46:13,685 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:46:13,688 - __main__ - INFO - Found 160 text records for word cloud
+2025-08-31 20:46:13,692 - __main__ - INFO - Generated 41 words for word cloud
+2025-08-31 20:46:13,693 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 41 words, 10 stream series
+2025-08-31 20:46:15,279 - __main__ - INFO - Received new insight: Breaking News in None
+2025-08-31 20:46:15,288 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:46:15,291 - __main__ - INFO - Found 161 text records for word cloud
+2025-08-31 20:46:15,295 - __main__ - INFO - Generated 41 words for word cloud
+2025-08-31 20:46:15,297 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 41 words, 10 stream series
+2025-08-31 20:46:19,365 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:46:19,365 - __main__ - INFO - Found 161 text records for word cloud
+2025-08-31 20:46:19,365 - __main__ - INFO - Generated 41 words for word cloud
+2025-08-31 20:46:19,365 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 41 words, 10 stream series
+2025-08-31 20:46:19,894 - __main__ - INFO - Received new insight: Violence in Germany
+2025-08-31 20:46:19,913 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:46:19,921 - __main__ - INFO - Found 162 text records for word cloud
+2025-08-31 20:46:19,926 - __main__ - INFO - Generated 41 words for word cloud
+2025-08-31 20:46:19,928 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 41 words, 10 stream series
+2025-08-31 20:46:22,004 - __main__ - INFO - Received new insight: Violence in Ukraine
+2025-08-31 20:46:22,020 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:46:22,020 - __main__ - INFO - Found 163 text records for word cloud
+2025-08-31 20:46:22,038 - __main__ - INFO - Generated 41 words for word cloud
+2025-08-31 20:46:22,038 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 41 words, 10 stream series
+2025-08-31 20:46:25,172 - __main__ - INFO - Received new insight: Hurricane in Seattle
+2025-08-31 20:46:25,193 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:46:25,203 - __main__ - INFO - Found 164 text records for word cloud
+2025-08-31 20:46:25,210 - __main__ - INFO - Generated 41 words for word cloud
+2025-08-31 20:46:25,210 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 41 words, 10 stream series
+2025-08-31 20:46:35,556 - __main__ - INFO - Received new insight: Toxic Exposure in Hyderabad
+2025-08-31 20:46:35,585 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:46:35,597 - __main__ - INFO - Found 165 text records for word cloud
+2025-08-31 20:46:35,601 - __main__ - INFO - Generated 41 words for word cloud
+2025-08-31 20:46:35,612 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 41 words, 10 stream series
+2025-08-31 20:46:40,644 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:46:40,656 - __main__ - INFO - Found 165 text records for word cloud
+2025-08-31 20:46:40,671 - __main__ - INFO - Generated 41 words for word cloud
+2025-08-31 20:46:40,673 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 41 words, 10 stream series
+2025-08-31 20:46:40,821 - __main__ - INFO - Received new insight: Violence in None
+2025-08-31 20:46:40,848 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:46:40,849 - __main__ - INFO - Found 166 text records for word cloud
+2025-08-31 20:46:40,869 - __main__ - INFO - Generated 41 words for word cloud
+2025-08-31 20:46:40,869 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 41 words, 10 stream series
+2025-08-31 20:46:49,422 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:46:49,428 - __main__ - INFO - Found 166 text records for word cloud
+2025-08-31 20:46:49,440 - __main__ - INFO - Generated 41 words for word cloud
+2025-08-31 20:46:49,442 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 41 words, 10 stream series
+2025-08-31 20:46:56,910 - __main__ - INFO - Received new insight: Alert in Delhi
+2025-08-31 20:46:56,937 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:46:56,939 - __main__ - INFO - Found 167 text records for word cloud
+2025-08-31 20:46:56,955 - __main__ - INFO - Generated 41 words for word cloud
+2025-08-31 20:46:56,955 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 41 words, 10 stream series
+2025-08-31 20:47:10,646 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:47:10,662 - __main__ - INFO - Found 167 text records for word cloud
+2025-08-31 20:47:10,662 - __main__ - INFO - Generated 41 words for word cloud
+2025-08-31 20:47:10,678 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 41 words, 10 stream series
+2025-08-31 20:47:11,253 - __main__ - INFO - Received new insight: Warning in Fuzhou
+2025-08-31 20:47:11,279 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:47:11,286 - __main__ - INFO - Found 168 text records for word cloud
+2025-08-31 20:47:11,303 - __main__ - INFO - Generated 41 words for word cloud
+2025-08-31 20:47:11,308 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 41 words, 10 stream series
+2025-08-31 20:47:15,984 - __main__ - INFO - Received new insight: Fire in None
+2025-08-31 20:47:16,013 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:47:16,014 - __main__ - INFO - Found 169 text records for word cloud
+2025-08-31 20:47:16,029 - __main__ - INFO - Generated 41 words for word cloud
+2025-08-31 20:47:16,029 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 41 words, 10 stream series
+2025-08-31 20:47:19,458 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:47:19,467 - __main__ - INFO - Found 169 text records for word cloud
+2025-08-31 20:47:19,476 - __main__ - INFO - Generated 41 words for word cloud
+2025-08-31 20:47:19,476 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 41 words, 10 stream series
+2025-08-31 20:47:24,315 - __main__ - INFO - Received new insight: Cyber Attack in Reddit
+2025-08-31 20:47:24,350 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:47:24,361 - __main__ - INFO - Found 170 text records for word cloud
+2025-08-31 20:47:24,378 - __main__ - INFO - Generated 41 words for word cloud
+2025-08-31 20:47:24,378 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 41 words, 10 stream series
+2025-08-31 20:47:40,667 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:47:40,669 - __main__ - INFO - Found 170 text records for word cloud
+2025-08-31 20:47:40,684 - __main__ - INFO - Generated 41 words for word cloud
+2025-08-31 20:47:40,688 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 41 words, 10 stream series
+2025-08-31 20:47:40,767 - __main__ - INFO - Received new insight: Flash Flood in India
+2025-08-31 20:47:40,776 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:47:40,792 - __main__ - INFO - Found 171 text records for word cloud
+2025-08-31 20:47:40,821 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:47:40,825 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:47:41,407 - __main__ - INFO - Received new insight: Urgent Situation in None
+2025-08-31 20:47:41,435 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:47:41,442 - __main__ - INFO - Found 172 text records for word cloud
+2025-08-31 20:47:41,456 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:47:41,457 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:47:45,619 - __main__ - INFO - Received new insight: Property Damage in None
+2025-08-31 20:47:45,653 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:47:45,664 - __main__ - INFO - Found 173 text records for word cloud
+2025-08-31 20:47:45,681 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:47:45,683 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:47:47,266 - __main__ - INFO - Received new insight: Pandemic in Minnesota
+2025-08-31 20:47:47,292 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:47:47,301 - __main__ - INFO - Found 174 text records for word cloud
+2025-08-31 20:47:47,316 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:47:47,316 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:47:48,899 - __main__ - INFO - Received new insight: Warning in None
+2025-08-31 20:47:48,930 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:47:48,930 - __main__ - INFO - Found 175 text records for word cloud
+2025-08-31 20:47:48,947 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:47:48,959 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:47:49,481 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:47:49,487 - __main__ - INFO - Found 175 text records for word cloud
+2025-08-31 20:47:49,498 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:47:49,498 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:47:50,565 - __main__ - INFO - Received new insight: Fire in None
+2025-08-31 20:47:50,581 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:47:50,596 - __main__ - INFO - Found 176 text records for word cloud
+2025-08-31 20:47:50,613 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:47:50,614 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:47:54,731 - __main__ - INFO - Received new insight: Property Damage in None
+2025-08-31 20:47:54,764 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:47:54,779 - __main__ - INFO - Found 177 text records for word cloud
+2025-08-31 20:47:54,796 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:47:54,796 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:48:10,653 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:48:10,655 - __main__ - INFO - Found 177 text records for word cloud
+2025-08-31 20:48:10,671 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:48:10,673 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:48:19,529 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:48:19,529 - __main__ - INFO - Found 177 text records for word cloud
+2025-08-31 20:48:19,549 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:48:19,552 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:48:40,658 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:48:40,664 - __main__ - INFO - Found 177 text records for word cloud
+2025-08-31 20:48:40,673 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:48:40,673 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:48:49,565 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:48:49,565 - __main__ - INFO - Found 177 text records for word cloud
+2025-08-31 20:48:49,587 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:48:49,587 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:49:10,655 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:49:10,660 - __main__ - INFO - Found 177 text records for word cloud
+2025-08-31 20:49:10,671 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:49:10,673 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:49:19,589 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:49:19,589 - __main__ - INFO - Found 177 text records for word cloud
+2025-08-31 20:49:19,600 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:49:19,601 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:49:40,662 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:49:40,668 - __main__ - INFO - Found 177 text records for word cloud
+2025-08-31 20:49:40,679 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:49:40,681 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:49:49,612 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:49:49,612 - __main__ - INFO - Found 177 text records for word cloud
+2025-08-31 20:49:49,627 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:49:49,627 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:49:59,076 - __main__ - INFO - Received new insight: Bombing in None
+2025-08-31 20:49:59,103 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:49:59,109 - __main__ - INFO - Found 178 text records for word cloud
+2025-08-31 20:49:59,124 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:49:59,128 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:50:00,973 - __main__ - INFO - Received new insight: Bombing in Bretagne
+2025-08-31 20:50:00,999 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:50:01,007 - __main__ - INFO - Found 179 text records for word cloud
+2025-08-31 20:50:01,024 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:50:01,024 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:50:03,190 - __main__ - INFO - Received new insight: Destruction in None
+2025-08-31 20:50:03,223 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:50:03,234 - __main__ - INFO - Found 180 text records for word cloud
+2025-08-31 20:50:03,241 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:50:03,257 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:50:06,872 - __main__ - INFO - Received new insight: Alert in Potholes
+2025-08-31 20:50:06,889 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:50:06,909 - __main__ - INFO - Found 181 text records for word cloud
+2025-08-31 20:50:06,925 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:50:06,929 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:50:10,671 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:50:10,677 - __main__ - INFO - Found 181 text records for word cloud
+2025-08-31 20:50:10,684 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:50:10,684 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:50:12,569 - __main__ - INFO - Received new insight: Flood in las próximas
+2025-08-31 20:50:12,604 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:50:12,604 - __main__ - INFO - Found 182 text records for word cloud
+2025-08-31 20:50:12,635 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:50:12,638 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:50:17,355 - __main__ - INFO - Received new insight: Toxic Exposure in None
+2025-08-31 20:50:17,366 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:50:17,383 - __main__ - INFO - Found 183 text records for word cloud
+2025-08-31 20:50:17,398 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:50:17,398 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:50:18,984 - __main__ - INFO - Received new insight: Fire in Toyama City
+2025-08-31 20:50:19,016 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:50:19,016 - __main__ - INFO - Found 184 text records for word cloud
+2025-08-31 20:50:19,034 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:50:19,047 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:50:19,631 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:50:19,631 - __main__ - INFO - Found 184 text records for word cloud
+2025-08-31 20:50:19,657 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:50:19,660 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:50:20,116 - __main__ - INFO - Received new insight: Tornado in France
+2025-08-31 20:50:20,149 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:50:20,164 - __main__ - INFO - Found 185 text records for word cloud
+2025-08-31 20:50:20,183 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:50:20,183 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:50:34,017 - __main__ - INFO - Received new insight: Emergency in ER
+2025-08-31 20:50:34,036 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:50:34,044 - __main__ - INFO - Found 186 text records for word cloud
+2025-08-31 20:50:34,060 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:50:34,060 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:50:34,630 - __main__ - INFO - Received new insight: Cyber Attack in California
+2025-08-31 20:50:34,654 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:50:34,661 - __main__ - INFO - Found 187 text records for word cloud
+2025-08-31 20:50:34,672 - __main__ - INFO - Generated 43 words for word cloud
+2025-08-31 20:50:34,675 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 43 words, 10 stream series
+2025-08-31 20:50:36,243 - __main__ - INFO - Received new insight: Fire in Oregon
+2025-08-31 20:50:36,276 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:50:36,290 - __main__ - INFO - Found 188 text records for word cloud
+2025-08-31 20:50:36,293 - __main__ - INFO - Generated 44 words for word cloud
+2025-08-31 20:50:36,309 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 44 words, 10 stream series
+2025-08-31 20:50:37,373 - __main__ - INFO - Received new insight: Mass Violence in US
+2025-08-31 20:50:37,392 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:50:37,397 - __main__ - INFO - Found 189 text records for word cloud
+2025-08-31 20:50:37,423 - __main__ - INFO - Generated 44 words for word cloud
+2025-08-31 20:50:37,427 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 44 words, 10 stream series
+2025-08-31 20:50:38,741 - __main__ - INFO - Received new insight: Hurricane in Hawaii
+2025-08-31 20:50:38,761 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:50:38,769 - __main__ - INFO - Found 190 text records for word cloud
+2025-08-31 20:50:38,774 - __main__ - INFO - Generated 44 words for word cloud
+2025-08-31 20:50:38,774 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 44 words, 10 stream series
+2025-08-31 20:50:40,440 - __main__ - INFO - Received new insight: Nuclear Accident in Alaska
+2025-08-31 20:50:40,476 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:50:40,484 - __main__ - INFO - Found 191 text records for word cloud
+2025-08-31 20:50:40,490 - __main__ - INFO - Generated 44 words for word cloud
+2025-08-31 20:50:40,490 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 44 words, 10 stream series
+2025-08-31 20:50:40,640 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:50:40,652 - __main__ - INFO - Found 191 text records for word cloud
+2025-08-31 20:50:40,655 - __main__ - INFO - Generated 44 words for word cloud
+2025-08-31 20:50:40,655 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 44 words, 10 stream series
+2025-08-31 20:50:49,669 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:50:49,675 - __main__ - INFO - Found 191 text records for word cloud
+2025-08-31 20:50:49,684 - __main__ - INFO - Generated 44 words for word cloud
+2025-08-31 20:50:49,684 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 44 words, 10 stream series
+2025-08-31 20:50:50,053 - __main__ - INFO - Received new insight: Violence in Islington
+2025-08-31 20:50:50,084 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:50:50,087 - __main__ - INFO - Found 192 text records for word cloud
+2025-08-31 20:50:50,102 - __main__ - INFO - Generated 44 words for word cloud
+2025-08-31 20:50:50,102 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 44 words, 10 stream series
+2025-08-31 20:50:54,035 - __main__ - INFO - Received new insight: Nuclear Accident in None
+2025-08-31 20:50:54,055 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:50:54,069 - __main__ - INFO - Found 193 text records for word cloud
+2025-08-31 20:50:54,085 - __main__ - INFO - Generated 44 words for word cloud
+2025-08-31 20:50:54,085 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 44 words, 10 stream series
+2025-08-31 20:50:57,730 - __main__ - INFO - Received new insight: Crisis in None
+2025-08-31 20:50:57,749 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:50:57,765 - __main__ - INFO - Found 194 text records for word cloud
+2025-08-31 20:50:57,780 - __main__ - INFO - Generated 44 words for word cloud
+2025-08-31 20:50:57,787 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 44 words, 10 stream series
+2025-08-31 20:51:00,403 - __main__ - INFO - Received new insight: Breaking News in None
+2025-08-31 20:51:00,435 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:51:00,435 - __main__ - INFO - Found 195 text records for word cloud
+2025-08-31 20:51:00,466 - __main__ - INFO - Generated 44 words for word cloud
+2025-08-31 20:51:00,466 - __main__ - INFO - Dashboard data generated with 16 countries, 10 radar series, 44 words, 10 stream series
+2025-08-31 20:51:08,695 - __main__ - INFO - Received new insight: Disaster in South Korea
+2025-08-31 20:51:08,730 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:51:08,740 - __main__ - INFO - Found 196 text records for word cloud
+2025-08-31 20:51:08,745 - __main__ - INFO - Generated 44 words for word cloud
+2025-08-31 20:51:08,762 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 44 words, 10 stream series
+2025-08-31 20:51:10,647 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:51:10,653 - __main__ - INFO - Found 196 text records for word cloud
+2025-08-31 20:51:10,669 - __main__ - INFO - Generated 44 words for word cloud
+2025-08-31 20:51:10,672 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 44 words, 10 stream series
+2025-08-31 20:51:14,416 - __main__ - INFO - Received new insight: Mass Violence in None
+2025-08-31 20:51:14,443 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:51:14,443 - __main__ - INFO - Found 197 text records for word cloud
+2025-08-31 20:51:14,460 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:51:14,474 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:51:19,712 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:51:19,719 - __main__ - INFO - Found 197 text records for word cloud
+2025-08-31 20:51:19,733 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:51:19,737 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:51:21,124 - __main__ - INFO - Received new insight: Crisis in Toronto
+2025-08-31 20:51:21,158 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:51:21,168 - __main__ - INFO - Found 198 text records for word cloud
+2025-08-31 20:51:21,172 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:51:21,190 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:51:34,501 - __main__ - INFO - Received new insight: Fire in None
+2025-08-31 20:51:34,532 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:51:34,535 - __main__ - INFO - Found 199 text records for word cloud
+2025-08-31 20:51:34,549 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:51:34,549 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:51:35,752 - __main__ - INFO - Received new insight: Fire in Memphis
+2025-08-31 20:51:35,765 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:51:35,782 - __main__ - INFO - Found 200 text records for word cloud
+2025-08-31 20:51:35,798 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:51:35,798 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:51:36,353 - __main__ - INFO - Received new insight: Warning in None
+2025-08-31 20:51:36,374 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:51:36,374 - __main__ - INFO - Found 201 text records for word cloud
+2025-08-31 20:51:36,404 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:51:36,404 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:51:40,651 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:51:40,656 - __main__ - INFO - Found 201 text records for word cloud
+2025-08-31 20:51:40,666 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:51:40,670 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:51:42,080 - __main__ - INFO - Received new insight: Property Damage in None
+2025-08-31 20:51:42,098 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:51:42,112 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:51:42,128 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:51:42,130 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:51:49,757 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:51:49,763 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:51:49,769 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:51:49,769 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:52:10,662 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:52:10,667 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:52:10,680 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:52:10,682 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:52:19,795 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:52:19,795 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:52:19,814 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:52:19,818 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:52:40,660 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:52:40,660 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:52:40,682 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:52:40,684 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:52:49,847 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:52:49,853 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:52:49,861 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:52:49,861 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:53:10,654 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:53:10,659 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:53:10,671 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:53:10,673 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:53:19,906 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:53:19,914 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:53:19,926 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:53:19,936 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:53:40,655 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:53:40,659 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:53:40,670 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:53:40,672 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:53:49,927 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:53:49,934 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:53:49,946 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:53:49,949 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:54:10,665 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:54:10,665 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:54:10,683 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:54:10,683 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:54:19,950 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:54:19,950 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:54:19,967 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:54:19,967 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:54:40,650 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:54:40,655 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:54:40,667 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:54:40,670 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:54:49,998 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:54:49,998 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:54:50,018 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:54:50,022 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:55:10,651 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:55:10,658 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:55:10,670 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:55:10,670 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:55:20,052 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:55:20,064 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:55:20,082 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:55:20,084 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:55:40,649 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:55:40,656 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:55:40,671 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:55:40,674 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:55:50,101 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:55:50,101 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:55:50,119 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:55:50,119 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:56:10,645 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:56:10,662 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:56:10,671 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:56:10,676 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:56:20,118 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:56:20,118 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:56:20,138 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:56:20,142 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:56:40,645 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:56:40,653 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:56:40,666 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:56:40,668 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:56:50,146 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:56:50,146 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:56:50,164 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:56:50,169 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:57:10,652 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:57:10,654 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:57:10,670 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:57:10,671 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:57:20,191 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:57:20,191 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:57:20,207 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:57:20,207 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:57:40,662 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:57:40,666 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:57:40,676 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:57:40,676 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:57:50,236 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:57:50,240 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:57:50,253 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:57:50,255 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:58:10,643 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:58:10,658 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:58:10,674 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:58:10,674 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:58:20,286 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:58:20,292 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:58:20,304 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:58:20,306 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:58:40,659 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:58:40,665 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:58:40,678 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:58:40,680 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:58:50,304 - __main__ - INFO - Generating advanced analytics data...
+2025-08-31 20:58:50,304 - __main__ - INFO - Found 202 text records for word cloud
+2025-08-31 20:58:50,319 - __main__ - INFO - Generated 45 words for word cloud
+2025-08-31 20:58:50,320 - __main__ - INFO - Dashboard data generated with 17 countries, 10 radar series, 45 words, 10 stream series
+2025-08-31 20:59:10,784 - __main__ - INFO - WebSocket disconnected. Total: 0
+2025-09-05 00:30:12,375 - __main__ - INFO - Starting Global Disaster Management API Server with Advanced Analytics...
+2025-09-05 00:30:12,542 - __main__ - INFO - Starting API server background tasks...
+2025-09-05 00:30:12,542 - __main__ - INFO - Advanced analytics features enabled
+2025-09-05 00:30:36,538 - __main__ - INFO - Received new insight: Violence in None
+2025-09-05 00:30:36,562 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:30:36,568 - __main__ - INFO - Found 45 text records for word cloud
+2025-09-05 00:30:36,572 - __main__ - INFO - Generated 22 words for word cloud
+2025-09-05 00:30:36,574 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 22 words, 10 stream series
+2025-09-05 00:30:40,668 - __main__ - INFO - Received new insight: Hurricane in Pacific
+2025-09-05 00:30:40,677 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:30:40,679 - __main__ - INFO - Found 46 text records for word cloud
+2025-09-05 00:30:40,680 - __main__ - INFO - Generated 22 words for word cloud
+2025-09-05 00:30:40,681 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 22 words, 10 stream series
+2025-09-05 00:30:55,545 - __main__ - INFO - Received new insight: Structural Collapse in Ashland
+2025-09-05 00:30:55,558 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:30:55,561 - __main__ - INFO - Found 47 text records for word cloud
+2025-09-05 00:30:55,563 - __main__ - INFO - Generated 22 words for word cloud
+2025-09-05 00:30:55,565 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 22 words, 10 stream series
+2025-09-05 00:31:00,180 - __main__ - INFO - Received new insight: Cyber Attack in None
+2025-09-05 00:31:00,190 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:31:00,193 - __main__ - INFO - Found 48 text records for word cloud
+2025-09-05 00:31:00,196 - __main__ - INFO - Generated 22 words for word cloud
+2025-09-05 00:31:00,198 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 22 words, 10 stream series
+2025-09-05 00:31:05,930 - __main__ - INFO - Received new insight: Property Damage in None
+2025-09-05 00:31:05,941 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:31:05,947 - __main__ - INFO - Found 49 text records for word cloud
+2025-09-05 00:31:05,949 - __main__ - INFO - Generated 22 words for word cloud
+2025-09-05 00:31:05,950 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 22 words, 10 stream series
+2025-09-05 00:31:07,164 - __main__ - INFO - New WebSocket connection. Total: 1
+2025-09-05 00:31:07,164 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:31:07,184 - __main__ - INFO - Found 49 text records for word cloud
+2025-09-05 00:31:07,189 - __main__ - INFO - Generated 22 words for word cloud
+2025-09-05 00:31:07,192 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 22 words, 10 stream series
+2025-09-05 00:31:07,201 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:31:07,205 - __main__ - INFO - Found 49 text records for word cloud
+2025-09-05 00:31:07,208 - __main__ - INFO - Generated 22 words for word cloud
+2025-09-05 00:31:07,210 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 22 words, 10 stream series
+2025-09-05 00:31:07,539 - __main__ - INFO - Received new insight: Emergency in DR
+2025-09-05 00:31:07,551 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:31:07,553 - __main__ - INFO - Found 50 text records for word cloud
+2025-09-05 00:31:07,555 - __main__ - INFO - Generated 22 words for word cloud
+2025-09-05 00:31:07,556 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 22 words, 10 stream series
+2025-09-05 00:31:08,109 - __main__ - INFO - Received new insight: Flood in Texas
+2025-09-05 00:31:08,121 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:31:08,123 - __main__ - INFO - Found 51 text records for word cloud
+2025-09-05 00:31:08,127 - __main__ - INFO - Generated 23 words for word cloud
+2025-09-05 00:31:08,129 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 23 words, 10 stream series
+2025-09-05 00:31:11,821 - __main__ - INFO - Received new insight: Bombing in Mumbai
+2025-09-05 00:31:11,850 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:31:11,862 - __main__ - INFO - Found 52 text records for word cloud
+2025-09-05 00:31:11,865 - __main__ - INFO - Generated 23 words for word cloud
+2025-09-05 00:31:11,865 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 23 words, 10 stream series
+2025-09-05 00:31:12,546 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:31:12,546 - __main__ - INFO - Found 52 text records for word cloud
+2025-09-05 00:31:12,546 - __main__ - INFO - Generated 23 words for word cloud
+2025-09-05 00:31:12,560 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 23 words, 10 stream series
+2025-09-05 00:31:22,145 - __main__ - INFO - Received new insight: Data Breach in None
+2025-09-05 00:31:22,157 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:31:22,174 - __main__ - INFO - Found 53 text records for word cloud
+2025-09-05 00:31:22,174 - __main__ - INFO - Generated 23 words for word cloud
+2025-09-05 00:31:22,178 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 23 words, 10 stream series
+2025-09-05 00:31:23,597 - __main__ - INFO - Received new insight: Warning in Veterinary Specialists Ireland
+2025-09-05 00:31:23,613 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:31:23,613 - __main__ - INFO - Found 54 text records for word cloud
+2025-09-05 00:31:23,631 - __main__ - INFO - Generated 23 words for word cloud
+2025-09-05 00:31:23,639 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 23 words, 10 stream series
+2025-09-05 00:31:24,189 - __main__ - INFO - Received new insight: Emergency Response in None
+2025-09-05 00:31:24,222 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:31:24,239 - __main__ - INFO - Found 55 text records for word cloud
+2025-09-05 00:31:24,239 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:31:24,239 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:31:27,543 - __main__ - INFO - Received new insight: Property Damage in None
+2025-09-05 00:31:27,573 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:31:27,587 - __main__ - INFO - Found 56 text records for word cloud
+2025-09-05 00:31:27,592 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:31:27,595 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:31:32,433 - __main__ - INFO - Received new insight: Warning in germany
+2025-09-05 00:31:32,465 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:31:32,481 - __main__ - INFO - Found 57 text records for word cloud
+2025-09-05 00:31:32,481 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:31:32,481 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:31:36,930 - __main__ - INFO - Received new insight: Disaster in hai
+2025-09-05 00:31:36,961 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:31:36,961 - __main__ - INFO - Found 58 text records for word cloud
+2025-09-05 00:31:36,961 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:31:36,977 - __main__ - INFO - Dashboard data generated with 9 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:31:37,169 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:31:37,183 - __main__ - INFO - Found 58 text records for word cloud
+2025-09-05 00:31:37,187 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:31:37,187 - __main__ - INFO - Dashboard data generated with 9 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:31:40,119 - __main__ - INFO - Received new insight: Bombing in North London
+2025-09-05 00:31:40,136 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:31:40,146 - __main__ - INFO - Found 59 text records for word cloud
+2025-09-05 00:31:40,151 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:31:40,151 - __main__ - INFO - Dashboard data generated with 10 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:31:40,767 - __main__ - INFO - Received new insight: Flood in None
+2025-09-05 00:31:40,791 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:31:40,802 - __main__ - INFO - Found 60 text records for word cloud
+2025-09-05 00:31:40,802 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:31:40,802 - __main__ - INFO - Dashboard data generated with 10 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:31:41,450 - __main__ - INFO - Received new insight: Breaking News in Germany
+2025-09-05 00:31:41,467 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:31:41,482 - __main__ - INFO - Found 61 text records for word cloud
+2025-09-05 00:31:41,484 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:31:41,484 - __main__ - INFO - Dashboard data generated with 10 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:31:42,064 - __main__ - INFO - Received new insight: Mass Violence in Markham
+2025-09-05 00:31:42,089 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:31:42,098 - __main__ - INFO - Found 62 text records for word cloud
+2025-09-05 00:31:42,104 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:31:42,104 - __main__ - INFO - Dashboard data generated with 10 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:31:42,564 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:31:42,564 - __main__ - INFO - Found 62 text records for word cloud
+2025-09-05 00:31:42,564 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:31:42,578 - __main__ - INFO - Dashboard data generated with 10 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:31:56,540 - __main__ - INFO - Received new insight: Bombing in Ahwatukee
+2025-09-05 00:31:56,561 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:31:56,567 - __main__ - INFO - Found 63 text records for word cloud
+2025-09-05 00:31:56,567 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:31:56,574 - __main__ - INFO - Dashboard data generated with 10 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:31:59,763 - __main__ - INFO - Received new insight: Flood in Delhi
+2025-09-05 00:31:59,770 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:31:59,792 - __main__ - INFO - Found 64 text records for word cloud
+2025-09-05 00:31:59,792 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:31:59,792 - __main__ - INFO - Dashboard data generated with 10 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:32:07,175 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:32:07,188 - __main__ - INFO - Found 64 text records for word cloud
+2025-09-05 00:32:07,189 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:32:07,189 - __main__ - INFO - Dashboard data generated with 10 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:32:12,602 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:32:12,602 - __main__ - INFO - Found 64 text records for word cloud
+2025-09-05 00:32:12,602 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:32:12,602 - __main__ - INFO - Dashboard data generated with 10 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:32:15,275 - __main__ - INFO - Received new insight: Hurricane in the North Atlantic
+2025-09-05 00:32:15,306 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:32:15,312 - __main__ - INFO - Found 65 text records for word cloud
+2025-09-05 00:32:15,316 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:32:15,320 - __main__ - INFO - Dashboard data generated with 10 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:32:19,980 - __main__ - INFO - Received new insight: Fire in None
+2025-09-05 00:32:19,995 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:32:20,013 - __main__ - INFO - Found 66 text records for word cloud
+2025-09-05 00:32:20,013 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:32:20,013 - __main__ - INFO - Dashboard data generated with 10 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:32:20,564 - __main__ - INFO - Received new insight: Storm in South
+2025-09-05 00:32:20,581 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:32:20,597 - __main__ - INFO - Found 67 text records for word cloud
+2025-09-05 00:32:20,597 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:32:20,597 - __main__ - INFO - Dashboard data generated with 10 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:32:22,284 - __main__ - INFO - Received new insight: Urgent Situation in Scotland
+2025-09-05 00:32:22,300 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:32:22,300 - __main__ - INFO - Found 68 text records for word cloud
+2025-09-05 00:32:22,316 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:32:22,318 - __main__ - INFO - Dashboard data generated with 10 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:32:24,082 - __main__ - INFO - Received new insight: Emergency in None
+2025-09-05 00:32:24,098 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:32:24,114 - __main__ - INFO - Found 69 text records for word cloud
+2025-09-05 00:32:24,114 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:32:24,114 - __main__ - INFO - Dashboard data generated with 10 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:32:37,173 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:32:37,190 - __main__ - INFO - Found 69 text records for word cloud
+2025-09-05 00:32:37,192 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:32:37,192 - __main__ - INFO - Dashboard data generated with 10 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:32:42,647 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:32:42,647 - __main__ - INFO - Found 69 text records for word cloud
+2025-09-05 00:32:42,663 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:32:42,663 - __main__ - INFO - Dashboard data generated with 10 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:33:07,180 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:33:07,196 - __main__ - INFO - Found 69 text records for word cloud
+2025-09-05 00:33:07,196 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:33:07,196 - __main__ - INFO - Dashboard data generated with 10 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:33:12,684 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:33:12,692 - __main__ - INFO - Found 69 text records for word cloud
+2025-09-05 00:33:12,699 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:33:12,699 - __main__ - INFO - Dashboard data generated with 10 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:33:37,200 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:33:37,205 - __main__ - INFO - Found 69 text records for word cloud
+2025-09-05 00:33:37,210 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:33:37,213 - __main__ - INFO - Dashboard data generated with 10 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:33:42,718 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:33:42,735 - __main__ - INFO - Found 69 text records for word cloud
+2025-09-05 00:33:42,735 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:33:42,735 - __main__ - INFO - Dashboard data generated with 10 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:34:07,196 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:34:07,204 - __main__ - INFO - Found 69 text records for word cloud
+2025-09-05 00:34:07,209 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:34:07,212 - __main__ - INFO - Dashboard data generated with 10 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:34:12,737 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:34:12,746 - __main__ - INFO - Found 69 text records for word cloud
+2025-09-05 00:34:12,753 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:34:12,753 - __main__ - INFO - Dashboard data generated with 10 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:34:29,336 - __main__ - INFO - Received new insight: Breaking News in West Coast
+2025-09-05 00:34:29,346 - __main__ - INFO - Generating advanced analytics data...
+2025-09-05 00:34:29,350 - __main__ - INFO - Found 70 text records for word cloud
+2025-09-05 00:34:29,352 - __main__ - INFO - Generated 24 words for word cloud
+2025-09-05 00:34:29,353 - __main__ - INFO - Dashboard data generated with 10 countries, 10 radar series, 24 words, 10 stream series
+2025-09-05 00:34:37,216 - __main__ - INFO - WebSocket disconnected. Total: 0
+2025-09-07 14:58:24,368 - __main__ - INFO - Starting Global Disaster Management API Server with Advanced Analytics...
+2025-09-07 14:58:24,535 - __main__ - INFO - Starting API server background tasks...
+2025-09-07 14:58:24,535 - __main__ - INFO - Advanced analytics features enabled
+2025-09-07 15:10:17,842 - __main__ - INFO - Starting Global Disaster Management API Server with Advanced Analytics...
+2025-09-07 15:10:17,913 - __main__ - INFO - Starting API server background tasks...
+2025-09-07 15:10:17,914 - __main__ - INFO - Advanced analytics features enabled
+2025-09-11 12:38:54,819 - __main__ - INFO - Starting Global Disaster Management API Server with Advanced Analytics...
+2025-09-11 12:38:55,019 - __main__ - INFO - Starting API server background tasks...
+2025-09-11 12:38:55,019 - __main__ - INFO - Advanced analytics features enabled
+2025-09-11 12:39:27,988 - __main__ - INFO - Received new insight: Emergency Response in None
+2025-09-11 12:39:28,008 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:39:28,011 - __main__ - INFO - Found 27 text records for word cloud
+2025-09-11 12:39:28,012 - __main__ - INFO - Generated 4 words for word cloud
+2025-09-11 12:39:28,013 - __main__ - INFO - Dashboard data generated with 7 countries, 8 radar series, 4 words, 10 stream series
+2025-09-11 12:39:32,372 - __main__ - INFO - Received new insight: Disaster in Mumbai
+2025-09-11 12:39:32,382 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:39:32,385 - __main__ - INFO - Found 28 text records for word cloud
+2025-09-11 12:39:32,386 - __main__ - INFO - Generated 4 words for word cloud
+2025-09-11 12:39:32,388 - __main__ - INFO - Dashboard data generated with 7 countries, 9 radar series, 4 words, 10 stream series
+2025-09-11 12:39:33,767 - __main__ - INFO - Received new insight: Cyber Attack in Mumbai
+2025-09-11 12:39:33,777 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:39:33,780 - __main__ - INFO - Found 29 text records for word cloud
+2025-09-11 12:39:33,781 - __main__ - INFO - Generated 4 words for word cloud
+2025-09-11 12:39:33,782 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 4 words, 10 stream series
+2025-09-11 12:39:35,582 - __main__ - INFO - Received new insight: Urgent Situation in None
+2025-09-11 12:39:35,593 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:39:35,596 - __main__ - INFO - Found 30 text records for word cloud
+2025-09-11 12:39:35,597 - __main__ - INFO - Generated 4 words for word cloud
+2025-09-11 12:39:35,598 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 4 words, 10 stream series
+2025-09-11 12:39:40,858 - __main__ - INFO - Received new insight: Property Damage in None
+2025-09-11 12:39:40,869 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:39:40,871 - __main__ - INFO - Found 31 text records for word cloud
+2025-09-11 12:39:40,872 - __main__ - INFO - Generated 4 words for word cloud
+2025-09-11 12:39:40,873 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 4 words, 10 stream series
+2025-09-11 12:39:45,996 - __main__ - INFO - Received new insight: Cyber Attack in Brisbane
+2025-09-11 12:39:46,009 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:39:46,012 - __main__ - INFO - Found 32 text records for word cloud
+2025-09-11 12:39:46,014 - __main__ - INFO - Generated 4 words for word cloud
+2025-09-11 12:39:46,016 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 4 words, 10 stream series
+2025-09-11 12:39:49,286 - __main__ - INFO - Received new insight: Heatwave in None
+2025-09-11 12:39:49,307 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:39:49,314 - __main__ - INFO - Found 33 text records for word cloud
+2025-09-11 12:39:49,318 - __main__ - INFO - Generated 4 words for word cloud
+2025-09-11 12:39:49,321 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 4 words, 10 stream series
+2025-09-11 12:39:53,420 - __main__ - INFO - Received new insight: Violence in UK
+2025-09-11 12:39:53,441 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:39:53,445 - __main__ - INFO - Found 34 text records for word cloud
+2025-09-11 12:39:53,447 - __main__ - INFO - Generated 5 words for word cloud
+2025-09-11 12:39:53,449 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 5 words, 10 stream series
+2025-09-11 12:39:58,497 - __main__ - INFO - Received new insight: Structural Collapse in delhi
+2025-09-11 12:39:58,512 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:39:58,517 - __main__ - INFO - Found 35 text records for word cloud
+2025-09-11 12:39:58,519 - __main__ - INFO - Generated 6 words for word cloud
+2025-09-11 12:39:58,521 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 6 words, 10 stream series
+2025-09-11 12:40:01,875 - __main__ - INFO - Received new insight: Structural Collapse in West
+2025-09-11 12:40:01,888 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:40:01,893 - __main__ - INFO - Found 36 text records for word cloud
+2025-09-11 12:40:01,896 - __main__ - INFO - Generated 6 words for word cloud
+2025-09-11 12:40:01,898 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 6 words, 10 stream series
+2025-09-11 12:40:04,444 - __main__ - INFO - Received new insight: Fire in None
+2025-09-11 12:40:04,457 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:40:04,464 - __main__ - INFO - Found 37 text records for word cloud
+2025-09-11 12:40:04,466 - __main__ - INFO - Generated 6 words for word cloud
+2025-09-11 12:40:04,467 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 6 words, 10 stream series
+2025-09-11 12:40:12,204 - __main__ - INFO - Received new insight: Urgent Situation in None
+2025-09-11 12:40:12,227 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:40:12,234 - __main__ - INFO - Found 38 text records for word cloud
+2025-09-11 12:40:12,237 - __main__ - INFO - Generated 6 words for word cloud
+2025-09-11 12:40:12,241 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 6 words, 10 stream series
+2025-09-11 12:40:13,454 - __main__ - INFO - Received new insight: Storm in Cacao
+2025-09-11 12:40:13,478 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:40:13,486 - __main__ - INFO - Found 39 text records for word cloud
+2025-09-11 12:40:13,491 - __main__ - INFO - Generated 6 words for word cloud
+2025-09-11 12:40:13,494 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 6 words, 10 stream series
+2025-09-11 12:40:23,756 - __main__ - INFO - Received new insight: Flood in None
+2025-09-11 12:40:23,764 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:40:23,766 - __main__ - INFO - Found 40 text records for word cloud
+2025-09-11 12:40:23,768 - __main__ - INFO - Generated 6 words for word cloud
+2025-09-11 12:40:23,769 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 6 words, 10 stream series
+2025-09-11 12:40:39,753 - __main__ - INFO - Received new insight: Alert in Seelampur metro
+2025-09-11 12:40:39,763 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:40:39,768 - __main__ - INFO - Found 41 text records for word cloud
+2025-09-11 12:40:39,770 - __main__ - INFO - Generated 7 words for word cloud
+2025-09-11 12:40:39,773 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 7 words, 10 stream series
+2025-09-11 12:40:51,917 - __main__ - INFO - Received new insight: Emergency in None
+2025-09-11 12:40:51,932 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:40:51,938 - __main__ - INFO - Found 42 text records for word cloud
+2025-09-11 12:40:51,941 - __main__ - INFO - Generated 7 words for word cloud
+2025-09-11 12:40:51,944 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 7 words, 10 stream series
+2025-09-11 12:40:53,081 - __main__ - INFO - Received new insight: Fire in Watermans Bay
+2025-09-11 12:40:53,094 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:40:53,100 - __main__ - INFO - Found 43 text records for word cloud
+2025-09-11 12:40:53,103 - __main__ - INFO - Generated 8 words for word cloud
+2025-09-11 12:40:53,106 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 8 words, 10 stream series
+2025-09-11 12:40:57,325 - __main__ - INFO - Received new insight: Property Damage in None
+2025-09-11 12:40:57,360 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:40:57,367 - __main__ - INFO - Found 44 text records for word cloud
+2025-09-11 12:40:57,371 - __main__ - INFO - Generated 8 words for word cloud
+2025-09-11 12:40:57,373 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 8 words, 10 stream series
+2025-09-11 12:41:04,531 - __main__ - INFO - Received new insight: Mass Violence in Drogheda
+2025-09-11 12:41:04,551 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:41:04,557 - __main__ - INFO - Found 45 text records for word cloud
+2025-09-11 12:41:04,560 - __main__ - INFO - Generated 8 words for word cloud
+2025-09-11 12:41:04,563 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 8 words, 10 stream series
+2025-09-11 12:41:14,770 - __main__ - INFO - Received new insight: Fire in Fort Worth
+2025-09-11 12:41:14,796 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:41:14,805 - __main__ - INFO - Found 46 text records for word cloud
+2025-09-11 12:41:14,811 - __main__ - INFO - Generated 8 words for word cloud
+2025-09-11 12:41:14,815 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 8 words, 10 stream series
+2025-09-11 12:41:23,137 - __main__ - INFO - Received new insight: Toxic Exposure in Dallas
+2025-09-11 12:41:23,147 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:41:23,149 - __main__ - INFO - Found 47 text records for word cloud
+2025-09-11 12:41:23,151 - __main__ - INFO - Generated 8 words for word cloud
+2025-09-11 12:41:23,152 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 8 words, 10 stream series
+2025-09-11 12:41:24,415 - __main__ - INFO - Received new insight: Violence in None
+2025-09-11 12:41:24,424 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:41:24,426 - __main__ - INFO - Found 48 text records for word cloud
+2025-09-11 12:41:24,427 - __main__ - INFO - Generated 8 words for word cloud
+2025-09-11 12:41:24,429 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 8 words, 10 stream series
+2025-09-11 12:41:26,672 - __main__ - INFO - Received new insight: Violence in India
+2025-09-11 12:41:26,683 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:41:26,686 - __main__ - INFO - Found 49 text records for word cloud
+2025-09-11 12:41:26,688 - __main__ - INFO - Generated 8 words for word cloud
+2025-09-11 12:41:26,689 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 8 words, 10 stream series
+2025-09-11 12:57:11,670 - __main__ - INFO - Starting Global Disaster Management API Server with Advanced Analytics...
+2025-09-11 12:57:11,707 - __main__ - INFO - Starting API server background tasks...
+2025-09-11 12:57:11,707 - __main__ - INFO - Advanced analytics features enabled
+2025-09-11 12:57:28,523 - __main__ - INFO - Received new insight: Violence in None
+2025-09-11 12:57:28,545 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:57:28,548 - __main__ - INFO - Found 50 text records for word cloud
+2025-09-11 12:57:28,550 - __main__ - INFO - Generated 8 words for word cloud
+2025-09-11 12:57:28,551 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 8 words, 10 stream series
+2025-09-11 12:57:31,365 - __main__ - INFO - Received new insight: Property Damage in None
+2025-09-11 12:57:31,376 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:57:31,379 - __main__ - INFO - Found 51 text records for word cloud
+2025-09-11 12:57:31,380 - __main__ - INFO - Generated 8 words for word cloud
+2025-09-11 12:57:31,382 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 8 words, 10 stream series
+2025-09-11 12:57:36,701 - __main__ - INFO - Received new insight: Urgent Situation in Wellington
+2025-09-11 12:57:36,711 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:57:36,714 - __main__ - INFO - Found 52 text records for word cloud
+2025-09-11 12:57:36,716 - __main__ - INFO - Generated 8 words for word cloud
+2025-09-11 12:57:36,717 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 8 words, 10 stream series
+2025-09-11 12:57:38,003 - __main__ - INFO - Received new insight: Nuclear Accident in None
+2025-09-11 12:57:38,012 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:57:38,015 - __main__ - INFO - Found 53 text records for word cloud
+2025-09-11 12:57:38,018 - __main__ - INFO - Generated 9 words for word cloud
+2025-09-11 12:57:38,020 - __main__ - INFO - Dashboard data generated with 7 countries, 10 radar series, 9 words, 10 stream series
+2025-09-11 12:57:42,789 - __main__ - INFO - Received new insight: Flood in Tokyo
+2025-09-11 12:57:42,798 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:57:42,800 - __main__ - INFO - Found 54 text records for word cloud
+2025-09-11 12:57:42,802 - __main__ - INFO - Generated 10 words for word cloud
+2025-09-11 12:57:42,803 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 10 words, 10 stream series
+2025-09-11 12:58:12,776 - __main__ - INFO - New WebSocket connection. Total: 1
+2025-09-11 12:58:12,795 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:58:12,803 - __main__ - INFO - Found 54 text records for word cloud
+2025-09-11 12:58:12,807 - __main__ - INFO - Generated 10 words for word cloud
+2025-09-11 12:58:12,810 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 10 words, 10 stream series
+2025-09-11 12:58:12,818 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:58:12,826 - __main__ - INFO - Found 54 text records for word cloud
+2025-09-11 12:58:12,830 - __main__ - INFO - Generated 10 words for word cloud
+2025-09-11 12:58:12,833 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 10 words, 10 stream series
+2025-09-11 12:58:41,743 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:58:41,749 - __main__ - INFO - Found 54 text records for word cloud
+2025-09-11 12:58:41,753 - __main__ - INFO - Generated 10 words for word cloud
+2025-09-11 12:58:41,756 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 10 words, 10 stream series
+2025-09-11 12:58:42,784 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:58:42,794 - __main__ - INFO - Found 54 text records for word cloud
+2025-09-11 12:58:42,799 - __main__ - INFO - Generated 10 words for word cloud
+2025-09-11 12:58:42,804 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 10 words, 10 stream series
+2025-09-11 12:59:11,791 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:59:11,806 - __main__ - INFO - Found 54 text records for word cloud
+2025-09-11 12:59:11,813 - __main__ - INFO - Generated 10 words for word cloud
+2025-09-11 12:59:11,820 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 10 words, 10 stream series
+2025-09-11 12:59:13,606 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:59:13,614 - __main__ - INFO - Found 54 text records for word cloud
+2025-09-11 12:59:13,619 - __main__ - INFO - Generated 10 words for word cloud
+2025-09-11 12:59:13,622 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 10 words, 10 stream series
+2025-09-11 12:59:41,835 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 12:59:41,848 - __main__ - INFO - Found 54 text records for word cloud
+2025-09-11 12:59:41,866 - __main__ - INFO - Generated 10 words for word cloud
+2025-09-11 12:59:41,874 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 10 words, 10 stream series
+2025-09-11 12:59:41,876 - __main__ - INFO - WebSocket disconnected. Total: 0
+2025-09-11 12:59:42,838 - __main__ - ERROR - WebSocket error: Cannot call "send" once a close message has been sent.
+2025-09-11 12:59:42,839 - __main__ - INFO - WebSocket disconnected. Total: 0
+2025-09-11 13:24:01,247 - __main__ - INFO - Starting Global Disaster Management API Server with Advanced Analytics...
+2025-09-11 13:24:01,303 - __main__ - INFO - Starting API server background tasks...
+2025-09-11 13:24:01,303 - __main__ - INFO - Advanced analytics features enabled
+2025-09-11 13:24:02,829 - __main__ - INFO - New WebSocket connection. Total: 1
+2025-09-11 13:24:02,835 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 13:24:02,844 - __main__ - INFO - Found 54 text records for word cloud
+2025-09-11 13:24:02,848 - __main__ - INFO - Generated 10 words for word cloud
+2025-09-11 13:24:02,851 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 10 words, 10 stream series
+2025-09-11 13:24:31,314 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 13:24:31,318 - __main__ - INFO - Found 54 text records for word cloud
+2025-09-11 13:24:31,320 - __main__ - INFO - Generated 10 words for word cloud
+2025-09-11 13:24:31,322 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 10 words, 10 stream series
+2025-09-11 13:24:31,322 - __main__ - INFO - WebSocket disconnected. Total: 0
+2025-09-11 13:24:32,855 - __main__ - ERROR - WebSocket error: Cannot call "send" once a close message has been sent.
+2025-09-11 13:24:32,857 - __main__ - INFO - WebSocket disconnected. Total: 0
+2025-09-11 13:24:46,363 - __main__ - INFO - Received new insight: Infrastructure Failure in Zomato
+2025-09-11 13:24:46,395 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 13:24:46,397 - __main__ - INFO - Found 55 text records for word cloud
+2025-09-11 13:24:46,399 - __main__ - INFO - Generated 10 words for word cloud
+2025-09-11 13:24:46,401 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 10 words, 10 stream series
+2025-09-11 13:24:47,280 - __main__ - INFO - Received new insight: Toxic Exposure in DM
+2025-09-11 13:24:47,290 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 13:24:47,294 - __main__ - INFO - Found 56 text records for word cloud
+2025-09-11 13:24:47,295 - __main__ - INFO - Generated 10 words for word cloud
+2025-09-11 13:24:47,296 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 10 words, 10 stream series
+2025-09-11 13:24:48,629 - __main__ - INFO - Received new insight: Emergency in None
+2025-09-11 13:24:48,641 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 13:24:48,644 - __main__ - INFO - Found 57 text records for word cloud
+2025-09-11 13:24:48,645 - __main__ - INFO - Generated 11 words for word cloud
+2025-09-11 13:24:48,647 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 11 words, 10 stream series
+2025-09-11 13:24:55,049 - __main__ - INFO - Received new insight: Heatwave in None
+2025-09-11 13:24:55,063 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 13:24:55,066 - __main__ - INFO - Found 58 text records for word cloud
+2025-09-11 13:24:55,068 - __main__ - INFO - Generated 12 words for word cloud
+2025-09-11 13:24:55,070 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 12 words, 10 stream series
+2025-09-11 13:24:57,396 - __main__ - INFO - Received new insight: Violence in None
+2025-09-11 13:24:57,407 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 13:24:57,409 - __main__ - INFO - Found 59 text records for word cloud
+2025-09-11 13:24:57,412 - __main__ - INFO - Generated 12 words for word cloud
+2025-09-11 13:24:57,413 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 12 words, 10 stream series
+2025-09-11 13:25:01,306 - __main__ - INFO - New WebSocket connection. Total: 1
+2025-09-11 13:25:01,320 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 13:25:01,326 - __main__ - INFO - Found 59 text records for word cloud
+2025-09-11 13:25:01,327 - __main__ - INFO - Generated 12 words for word cloud
+2025-09-11 13:25:01,328 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 12 words, 10 stream series
+2025-09-11 13:25:01,336 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 13:25:01,340 - __main__ - INFO - Found 59 text records for word cloud
+2025-09-11 13:25:01,341 - __main__ - INFO - Generated 12 words for word cloud
+2025-09-11 13:25:01,343 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 12 words, 10 stream series
+2025-09-11 13:25:01,347 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 13:25:01,351 - __main__ - INFO - Found 59 text records for word cloud
+2025-09-11 13:25:01,353 - __main__ - INFO - Generated 12 words for word cloud
+2025-09-11 13:25:01,356 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 12 words, 10 stream series
+2025-09-11 13:25:02,182 - __main__ - INFO - Received new insight: Hostage Situation in Gaza
+2025-09-11 13:25:02,193 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 13:25:02,195 - __main__ - INFO - Found 60 text records for word cloud
+2025-09-11 13:25:02,199 - __main__ - INFO - Generated 12 words for word cloud
+2025-09-11 13:25:02,201 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 12 words, 10 stream series
+2025-09-11 13:25:03,922 - __main__ - INFO - Received new insight: Fire in None
+2025-09-11 13:25:03,951 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 13:25:03,958 - __main__ - INFO - Found 61 text records for word cloud
+2025-09-11 13:25:03,962 - __main__ - INFO - Generated 13 words for word cloud
+2025-09-11 13:25:03,965 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 13 words, 10 stream series
+2025-09-11 13:25:31,325 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 13:25:31,332 - __main__ - INFO - Found 61 text records for word cloud
+2025-09-11 13:25:31,336 - __main__ - INFO - Generated 13 words for word cloud
+2025-09-11 13:25:31,339 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 13 words, 10 stream series
+2025-09-11 13:25:31,348 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 13:25:31,355 - __main__ - INFO - Found 61 text records for word cloud
+2025-09-11 13:25:31,360 - __main__ - INFO - Generated 13 words for word cloud
+2025-09-11 13:25:31,364 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 13 words, 10 stream series
+2025-09-11 13:26:01,375 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 13:26:01,381 - __main__ - INFO - Found 61 text records for word cloud
+2025-09-11 13:26:01,383 - __main__ - INFO - Generated 13 words for word cloud
+2025-09-11 13:26:01,385 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 13 words, 10 stream series
+2025-09-11 13:26:01,585 - __main__ - INFO - Generating advanced analytics data...
+2025-09-11 13:26:01,593 - __main__ - INFO - Found 61 text records for word cloud
+2025-09-11 13:26:01,599 - __main__ - INFO - Generated 13 words for word cloud
+2025-09-11 13:26:01,604 - __main__ - INFO - Dashboard data generated with 8 countries, 10 radar series, 13 words, 10 stream series
+2025-09-11 13:26:31,365 - __main__ - INFO - WebSocket disconnected. Total: 0
+2025-11-02 11:41:23,274 - __main__ - INFO - Starting Global Disaster Management API Server with Advanced Analytics...
+2025-11-02 11:41:23,592 - __main__ - INFO - Starting API server background tasks...
+2025-11-02 11:41:23,594 - __main__ - INFO - Advanced analytics features enabled
+2025-11-02 11:43:15,183 - __main__ - INFO - Received new insight: Disaster in None
+2025-11-02 11:43:15,211 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:43:15,215 - __main__ - INFO - Found 1 text records for word cloud
+2025-11-02 11:43:15,216 - __main__ - INFO - Generated 0 words for word cloud
+2025-11-02 11:43:15,217 - __main__ - INFO - Dashboard data generated with 0 countries, 0 radar series, 3 words, 0 stream series
+2025-11-02 11:43:20,051 - __main__ - INFO - Received new insight: Flood in Venice
+2025-11-02 11:43:20,062 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:43:20,065 - __main__ - INFO - Found 2 text records for word cloud
+2025-11-02 11:43:20,065 - __main__ - INFO - Generated 1 words for word cloud
+2025-11-02 11:43:20,066 - __main__ - INFO - Dashboard data generated with 0 countries, 0 radar series, 1 words, 0 stream series
+2025-11-02 11:43:20,972 - __main__ - INFO - Received new insight: Property Damage in None
+2025-11-02 11:43:20,984 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:43:20,986 - __main__ - INFO - Found 3 text records for word cloud
+2025-11-02 11:43:20,987 - __main__ - INFO - Generated 1 words for word cloud
+2025-11-02 11:43:20,988 - __main__ - INFO - Dashboard data generated with 0 countries, 0 radar series, 1 words, 0 stream series
+2025-11-02 11:43:32,834 - __main__ - INFO - Received new insight: Crisis in San Diego County
+2025-11-02 11:43:32,854 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:43:32,864 - __main__ - INFO - Found 4 text records for word cloud
+2025-11-02 11:43:32,865 - __main__ - INFO - Generated 1 words for word cloud
+2025-11-02 11:43:32,869 - __main__ - INFO - Dashboard data generated with 0 countries, 0 radar series, 1 words, 0 stream series
+2025-11-02 11:43:36,680 - __main__ - INFO - Received new insight: Bombing in Seelampur
+2025-11-02 11:43:36,690 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:43:36,693 - __main__ - INFO - Found 5 text records for word cloud
+2025-11-02 11:43:36,694 - __main__ - INFO - Generated 1 words for word cloud
+2025-11-02 11:43:36,695 - __main__ - INFO - Dashboard data generated with 0 countries, 0 radar series, 1 words, 0 stream series
+2025-11-02 11:43:38,961 - __main__ - INFO - Received new insight: Structural Collapse in None
+2025-11-02 11:43:38,971 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:43:38,973 - __main__ - INFO - Found 6 text records for word cloud
+2025-11-02 11:43:38,973 - __main__ - INFO - Generated 1 words for word cloud
+2025-11-02 11:43:38,974 - __main__ - INFO - Dashboard data generated with 0 countries, 0 radar series, 1 words, 0 stream series
+2025-11-02 11:43:42,814 - __main__ - INFO - Received new insight: Industrial Accident in Mexico
+2025-11-02 11:43:42,828 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:43:42,832 - __main__ - INFO - Found 7 text records for word cloud
+2025-11-02 11:43:42,833 - __main__ - INFO - Generated 1 words for word cloud
+2025-11-02 11:43:42,834 - __main__ - INFO - Dashboard data generated with 1 countries, 0 radar series, 1 words, 0 stream series
+2025-11-02 11:43:45,166 - __main__ - INFO - Received new insight: Tornado in None
+2025-11-02 11:43:45,179 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:43:45,181 - __main__ - INFO - Found 8 text records for word cloud
+2025-11-02 11:43:45,182 - __main__ - INFO - Generated 2 words for word cloud
+2025-11-02 11:43:45,184 - __main__ - INFO - Dashboard data generated with 1 countries, 0 radar series, 2 words, 0 stream series
+2025-11-02 11:43:46,193 - __main__ - INFO - Received new insight: Fire in Diwali
+2025-11-02 11:43:46,204 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:43:46,207 - __main__ - INFO - Found 9 text records for word cloud
+2025-11-02 11:43:46,208 - __main__ - INFO - Generated 3 words for word cloud
+2025-11-02 11:43:46,209 - __main__ - INFO - Dashboard data generated with 1 countries, 0 radar series, 3 words, 0 stream series
+2025-11-02 11:43:47,053 - __main__ - INFO - Received new insight: Industrial Accident in None
+2025-11-02 11:43:47,064 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:43:47,068 - __main__ - INFO - Found 10 text records for word cloud
+2025-11-02 11:43:47,069 - __main__ - INFO - Generated 3 words for word cloud
+2025-11-02 11:43:47,074 - __main__ - INFO - Dashboard data generated with 1 countries, 1 radar series, 3 words, 0 stream series
+2025-11-02 11:43:48,553 - __main__ - INFO - Received new insight: Toxic Exposure in None
+2025-11-02 11:43:48,568 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:43:48,575 - __main__ - INFO - Found 11 text records for word cloud
+2025-11-02 11:43:48,576 - __main__ - INFO - Generated 3 words for word cloud
+2025-11-02 11:43:48,578 - __main__ - INFO - Dashboard data generated with 1 countries, 1 radar series, 3 words, 0 stream series
+2025-11-02 11:43:50,754 - __main__ - INFO - Received new insight: Fire in None
+2025-11-02 11:43:50,770 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:43:50,775 - __main__ - INFO - Found 12 text records for word cloud
+2025-11-02 11:43:50,776 - __main__ - INFO - Generated 3 words for word cloud
+2025-11-02 11:43:50,778 - __main__ - INFO - Dashboard data generated with 1 countries, 2 radar series, 3 words, 0 stream series
+2025-11-02 11:43:51,965 - __main__ - INFO - Received new insight: Breaking News in None
+2025-11-02 11:43:51,980 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:43:51,987 - __main__ - INFO - Found 13 text records for word cloud
+2025-11-02 11:43:51,988 - __main__ - INFO - Generated 3 words for word cloud
+2025-11-02 11:43:51,992 - __main__ - INFO - Dashboard data generated with 1 countries, 2 radar series, 3 words, 0 stream series
+2025-11-02 11:43:56,105 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:43:56,108 - __main__ - INFO - Found 14 text records for word cloud
+2025-11-02 11:43:56,109 - __main__ - INFO - Generated 4 words for word cloud
+2025-11-02 11:43:56,111 - __main__ - INFO - Dashboard data generated with 2 countries, 2 radar series, 4 words, 0 stream series
+2025-11-02 11:43:56,116 - __main__ - INFO - New WebSocket connection. Total: 1
+2025-11-02 11:43:56,119 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:43:56,135 - __main__ - INFO - Found 14 text records for word cloud
+2025-11-02 11:43:56,140 - __main__ - INFO - Generated 4 words for word cloud
+2025-11-02 11:43:56,152 - __main__ - INFO - Dashboard data generated with 2 countries, 2 radar series, 4 words, 0 stream series
+2025-11-02 11:43:56,388 - __main__ - INFO - Received new insight: Wildfire in Delhi
+2025-11-02 11:43:56,393 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:43:56,402 - __main__ - INFO - Found 14 text records for word cloud
+2025-11-02 11:43:56,404 - __main__ - INFO - Generated 4 words for word cloud
+2025-11-02 11:43:56,407 - __main__ - INFO - Dashboard data generated with 2 countries, 2 radar series, 4 words, 0 stream series
+2025-11-02 11:44:03,684 - __main__ - INFO - Received new insight: Hurricane in Jamaica
+2025-11-02 11:44:03,713 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:44:03,720 - __main__ - INFO - Found 15 text records for word cloud
+2025-11-02 11:44:03,722 - __main__ - INFO - Generated 5 words for word cloud
+2025-11-02 11:44:03,726 - __main__ - INFO - Dashboard data generated with 2 countries, 2 radar series, 5 words, 0 stream series
+2025-11-02 11:44:12,877 - __main__ - INFO - Received new insight: Terrorism in None
+2025-11-02 11:44:12,928 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:44:12,943 - __main__ - INFO - Found 16 text records for word cloud
+2025-11-02 11:44:12,946 - __main__ - INFO - Generated 6 words for word cloud
+2025-11-02 11:44:12,950 - __main__ - INFO - Dashboard data generated with 2 countries, 2 radar series, 6 words, 0 stream series
+2025-11-02 11:44:14,221 - __main__ - INFO - Received new insight: Hurricane in Jamaica
+2025-11-02 11:44:14,258 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:44:14,263 - __main__ - INFO - Found 17 text records for word cloud
+2025-11-02 11:44:14,265 - __main__ - INFO - Generated 6 words for word cloud
+2025-11-02 11:44:14,268 - __main__ - INFO - Dashboard data generated with 2 countries, 3 radar series, 6 words, 0 stream series
+2025-11-02 11:44:16,696 - __main__ - INFO - Received new insight: Hurricane in Jamaica
+2025-11-02 11:44:16,726 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:44:16,731 - __main__ - INFO - Found 18 text records for word cloud
+2025-11-02 11:44:16,733 - __main__ - INFO - Generated 6 words for word cloud
+2025-11-02 11:44:16,735 - __main__ - INFO - Dashboard data generated with 2 countries, 3 radar series, 6 words, 1 stream series
+2025-11-02 11:44:23,086 - __main__ - INFO - Received new insight: Property Damage in Delhi
+2025-11-02 11:44:23,122 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:44:23,128 - __main__ - INFO - Found 19 text records for word cloud
+2025-11-02 11:44:23,130 - __main__ - INFO - Generated 9 words for word cloud
+2025-11-02 11:44:23,135 - __main__ - INFO - Dashboard data generated with 2 countries, 4 radar series, 9 words, 1 stream series
+2025-11-02 11:44:23,661 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:44:23,668 - __main__ - INFO - Found 19 text records for word cloud
+2025-11-02 11:44:23,670 - __main__ - INFO - Generated 9 words for word cloud
+2025-11-02 11:44:23,674 - __main__ - INFO - Dashboard data generated with 2 countries, 4 radar series, 9 words, 1 stream series
+2025-11-02 11:44:26,093 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:44:26,100 - __main__ - INFO - Found 19 text records for word cloud
+2025-11-02 11:44:26,102 - __main__ - INFO - Generated 9 words for word cloud
+2025-11-02 11:44:26,105 - __main__ - INFO - Dashboard data generated with 2 countries, 4 radar series, 9 words, 1 stream series
+2025-11-02 11:44:27,366 - __main__ - INFO - Received new insight: Mass Casualty Event in Delhi
+2025-11-02 11:44:27,394 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:44:27,406 - __main__ - INFO - Found 20 text records for word cloud
+2025-11-02 11:44:27,408 - __main__ - INFO - Generated 9 words for word cloud
+2025-11-02 11:44:27,411 - __main__ - INFO - Dashboard data generated with 2 countries, 4 radar series, 9 words, 1 stream series
+2025-11-02 11:44:36,848 - __main__ - INFO - Received new insight: Property Damage in Auckland
+2025-11-02 11:44:36,872 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:44:36,878 - __main__ - INFO - Found 21 text records for word cloud
+2025-11-02 11:44:36,881 - __main__ - INFO - Generated 9 words for word cloud
+2025-11-02 11:44:36,884 - __main__ - INFO - Dashboard data generated with 3 countries, 4 radar series, 9 words, 2 stream series
+2025-11-02 11:44:38,665 - __main__ - INFO - Received new insight: Urgent Situation in None
+2025-11-02 11:44:38,693 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:44:38,700 - __main__ - INFO - Found 22 text records for word cloud
+2025-11-02 11:44:38,702 - __main__ - INFO - Generated 9 words for word cloud
+2025-11-02 11:44:38,705 - __main__ - INFO - Dashboard data generated with 3 countries, 4 radar series, 9 words, 2 stream series
+2025-11-02 11:44:40,360 - __main__ - INFO - Received new insight: Fire in None
+2025-11-02 11:44:40,389 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:44:40,398 - __main__ - INFO - Found 23 text records for word cloud
+2025-11-02 11:44:40,401 - __main__ - INFO - Generated 9 words for word cloud
+2025-11-02 11:44:40,404 - __main__ - INFO - Dashboard data generated with 3 countries, 4 radar series, 9 words, 3 stream series
+2025-11-02 11:44:43,079 - __main__ - INFO - Received new insight: Fire in None
+2025-11-02 11:44:43,111 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:44:43,118 - __main__ - INFO - Found 24 text records for word cloud
+2025-11-02 11:44:43,121 - __main__ - INFO - Generated 10 words for word cloud
+2025-11-02 11:44:43,124 - __main__ - INFO - Dashboard data generated with 3 countries, 4 radar series, 10 words, 3 stream series
+2025-11-02 11:44:44,353 - __main__ - INFO - Received new insight: Violence in Bangladesh
+2025-11-02 11:44:44,386 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:44:44,392 - __main__ - INFO - Found 25 text records for word cloud
+2025-11-02 11:44:44,395 - __main__ - INFO - Generated 10 words for word cloud
+2025-11-02 11:44:44,398 - __main__ - INFO - Dashboard data generated with 4 countries, 4 radar series, 10 words, 3 stream series
+2025-11-02 11:44:53,698 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:44:53,703 - __main__ - INFO - Found 26 text records for word cloud
+2025-11-02 11:44:53,705 - __main__ - INFO - Generated 12 words for word cloud
+2025-11-02 11:44:53,707 - __main__ - INFO - Dashboard data generated with 4 countries, 5 radar series, 12 words, 3 stream series
+2025-11-02 11:44:54,245 - __main__ - INFO - Received new insight: Wildfire in None
+2025-11-02 11:44:54,250 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:44:54,257 - __main__ - INFO - Found 26 text records for word cloud
+2025-11-02 11:44:54,260 - __main__ - INFO - Generated 12 words for word cloud
+2025-11-02 11:44:54,263 - __main__ - INFO - Dashboard data generated with 4 countries, 5 radar series, 12 words, 3 stream series
+2025-11-02 11:44:56,100 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:44:56,107 - __main__ - INFO - Found 26 text records for word cloud
+2025-11-02 11:44:56,110 - __main__ - INFO - Generated 12 words for word cloud
+2025-11-02 11:44:56,113 - __main__ - INFO - Dashboard data generated with 4 countries, 5 radar series, 12 words, 3 stream series
+2025-11-02 11:44:57,984 - __main__ - INFO - Received new insight: Earthquake in Allston
+2025-11-02 11:44:58,012 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:44:58,020 - __main__ - INFO - Found 27 text records for word cloud
+2025-11-02 11:44:58,023 - __main__ - INFO - Generated 13 words for word cloud
+2025-11-02 11:44:58,026 - __main__ - INFO - Dashboard data generated with 4 countries, 5 radar series, 13 words, 3 stream series
+2025-11-02 11:45:03,743 - __main__ - INFO - Received new insight: Breaking News in Memphis
+2025-11-02 11:45:03,772 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:45:03,779 - __main__ - INFO - Found 28 text records for word cloud
+2025-11-02 11:45:03,783 - __main__ - INFO - Generated 13 words for word cloud
+2025-11-02 11:45:03,787 - __main__ - INFO - Dashboard data generated with 4 countries, 6 radar series, 13 words, 3 stream series
+2025-11-02 11:45:23,731 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 11:45:23,741 - __main__ - INFO - Found 28 text records for word cloud
+2025-11-02 11:45:23,746 - __main__ - INFO - Generated 13 words for word cloud
+2025-11-02 11:45:23,752 - __main__ - INFO - Dashboard data generated with 4 countries, 6 radar series, 13 words, 3 stream series
+2025-11-02 11:45:23,753 - __main__ - INFO - WebSocket disconnected. Total: 0
+2025-11-02 11:45:26,194 - __main__ - ERROR - WebSocket error: Cannot call "send" once a close message has been sent.
+2025-11-02 11:45:26,194 - __main__ - INFO - WebSocket disconnected. Total: 0
+2025-11-02 14:16:04,251 - __main__ - INFO - Starting Global Disaster Management API Server with Advanced Analytics...
+2025-11-02 14:16:04,470 - __main__ - INFO - Starting API server background tasks...
+2025-11-02 14:16:04,471 - __main__ - INFO - Advanced analytics features enabled
+2025-11-02 14:16:40,135 - __main__ - INFO - Received new insight: Structural Collapse in None
+2025-11-02 14:16:40,164 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 14:16:40,168 - __main__ - INFO - Found 29 text records for word cloud
+2025-11-02 14:16:40,170 - __main__ - INFO - Generated 13 words for word cloud
+2025-11-02 14:16:40,173 - __main__ - INFO - Dashboard data generated with 4 countries, 7 radar series, 13 words, 3 stream series
+2025-11-02 14:16:45,098 - __main__ - INFO - Received new insight: Avalanche in None
+2025-11-02 14:16:45,114 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 14:16:45,117 - __main__ - INFO - Found 30 text records for word cloud
+2025-11-02 14:16:45,119 - __main__ - INFO - Generated 13 words for word cloud
+2025-11-02 14:16:45,121 - __main__ - INFO - Dashboard data generated with 4 countries, 7 radar series, 13 words, 3 stream series
+2025-11-02 14:16:49,466 - __main__ - INFO - Received new insight: Emergency in None
+2025-11-02 14:16:49,485 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 14:16:49,491 - __main__ - INFO - Found 31 text records for word cloud
+2025-11-02 14:16:49,494 - __main__ - INFO - Generated 15 words for word cloud
+2025-11-02 14:16:49,497 - __main__ - INFO - Dashboard data generated with 4 countries, 7 radar series, 15 words, 3 stream series
+2025-11-02 14:16:53,489 - __main__ - INFO - New WebSocket connection. Total: 1
+2025-11-02 14:16:53,495 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 14:16:53,511 - __main__ - INFO - Found 31 text records for word cloud
+2025-11-02 14:16:53,515 - __main__ - INFO - Generated 15 words for word cloud
+2025-11-02 14:16:53,519 - __main__ - INFO - Dashboard data generated with 4 countries, 7 radar series, 15 words, 3 stream series
+2025-11-02 14:16:53,539 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 14:16:53,550 - __main__ - INFO - Found 31 text records for word cloud
+2025-11-02 14:16:53,553 - __main__ - INFO - Generated 15 words for word cloud
+2025-11-02 14:16:53,556 - __main__ - INFO - Dashboard data generated with 4 countries, 7 radar series, 15 words, 3 stream series
+2025-11-02 14:16:55,193 - __main__ - INFO - Received new insight: Tornado in None
+2025-11-02 14:16:55,237 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 14:16:55,248 - __main__ - INFO - Found 32 text records for word cloud
+2025-11-02 14:16:55,252 - __main__ - INFO - Generated 15 words for word cloud
+2025-11-02 14:16:55,256 - __main__ - INFO - Dashboard data generated with 4 countries, 8 radar series, 15 words, 3 stream series
+2025-11-02 14:17:02,981 - __main__ - INFO - Received new insight: Toxic Exposure in Delhi
+2025-11-02 14:17:03,014 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 14:17:03,028 - __main__ - INFO - Found 33 text records for word cloud
+2025-11-02 14:17:03,035 - __main__ - INFO - Generated 15 words for word cloud
+2025-11-02 14:17:03,040 - __main__ - INFO - Dashboard data generated with 4 countries, 9 radar series, 15 words, 3 stream series
+2025-11-02 14:17:04,514 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 14:17:04,525 - __main__ - INFO - Found 33 text records for word cloud
+2025-11-02 14:17:04,535 - __main__ - INFO - Generated 15 words for word cloud
+2025-11-02 14:17:04,541 - __main__ - INFO - Dashboard data generated with 4 countries, 9 radar series, 15 words, 3 stream series
+2025-11-02 14:17:10,057 - __main__ - INFO - Received new insight: Storm in None
+2025-11-02 14:17:10,086 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 14:17:10,100 - __main__ - INFO - Found 34 text records for word cloud
+2025-11-02 14:17:10,105 - __main__ - INFO - Generated 16 words for word cloud
+2025-11-02 14:17:10,111 - __main__ - INFO - Dashboard data generated with 4 countries, 9 radar series, 16 words, 3 stream series
+2025-11-02 14:17:12,452 - __main__ - INFO - Received new insight: Fire in Delhi
+2025-11-02 14:17:12,487 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 14:17:12,502 - __main__ - INFO - Found 35 text records for word cloud
+2025-11-02 14:17:12,510 - __main__ - INFO - Generated 16 words for word cloud
+2025-11-02 14:17:12,515 - __main__ - INFO - Dashboard data generated with 4 countries, 9 radar series, 16 words, 3 stream series
+2025-11-02 14:17:16,898 - __main__ - INFO - Received new insight: Crisis in Germany
+2025-11-02 14:17:16,927 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 14:17:16,939 - __main__ - INFO - Found 36 text records for word cloud
+2025-11-02 14:17:16,944 - __main__ - INFO - Generated 16 words for word cloud
+2025-11-02 14:17:16,950 - __main__ - INFO - Dashboard data generated with 5 countries, 10 radar series, 16 words, 3 stream series
+2025-11-02 14:17:19,050 - __main__ - INFO - Received new insight: Fire in None
+2025-11-02 14:17:19,087 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 14:17:19,096 - __main__ - INFO - Found 37 text records for word cloud
+2025-11-02 14:17:19,102 - __main__ - INFO - Generated 16 words for word cloud
+2025-11-02 14:17:19,106 - __main__ - INFO - Dashboard data generated with 5 countries, 10 radar series, 16 words, 3 stream series
+2025-11-02 14:17:22,931 - __main__ - INFO - Received new insight: Flood in None
+2025-11-02 14:17:22,973 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 14:17:22,985 - __main__ - INFO - Found 38 text records for word cloud
+2025-11-02 14:17:22,990 - __main__ - INFO - Generated 16 words for word cloud
+2025-11-02 14:17:22,996 - __main__ - INFO - Dashboard data generated with 5 countries, 10 radar series, 16 words, 3 stream series
+2025-11-02 14:17:23,507 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 14:17:23,523 - __main__ - INFO - Found 38 text records for word cloud
+2025-11-02 14:17:23,531 - __main__ - INFO - Generated 16 words for word cloud
+2025-11-02 14:17:23,538 - __main__ - INFO - Dashboard data generated with 5 countries, 10 radar series, 16 words, 3 stream series
+2025-11-02 14:17:24,688 - __main__ - INFO - Received new insight: Ransomware Attack in Linux
+2025-11-02 14:17:24,719 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 14:17:24,735 - __main__ - INFO - Found 39 text records for word cloud
+2025-11-02 14:17:24,742 - __main__ - INFO - Generated 16 words for word cloud
+2025-11-02 14:17:24,752 - __main__ - INFO - Dashboard data generated with 5 countries, 10 radar series, 16 words, 3 stream series
+2025-11-02 14:17:26,828 - __main__ - INFO - Received new insight: Fire in None
+2025-11-02 14:17:26,864 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 14:17:26,875 - __main__ - INFO - Found 40 text records for word cloud
+2025-11-02 14:17:26,883 - __main__ - INFO - Generated 16 words for word cloud
+2025-11-02 14:17:26,890 - __main__ - INFO - Dashboard data generated with 5 countries, 10 radar series, 16 words, 3 stream series
+2025-11-02 14:17:29,571 - __main__ - INFO - Received new insight: Fire in the canyon creek
+2025-11-02 14:17:29,601 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 14:17:29,612 - __main__ - INFO - Found 41 text records for word cloud
+2025-11-02 14:17:29,619 - __main__ - INFO - Generated 16 words for word cloud
+2025-11-02 14:17:29,624 - __main__ - INFO - Dashboard data generated with 5 countries, 10 radar series, 16 words, 3 stream series
+2025-11-02 14:17:34,563 - __main__ - INFO - Generating advanced analytics data...
+2025-11-02 14:17:34,577 - __main__ - INFO - Found 41 text records for word cloud
+2025-11-02 14:17:34,582 - __main__ - INFO - Generated 16 words for word cloud
+2025-11-02 14:17:34,591 - __main__ - INFO - Dashboard data generated with 5 countries, 10 radar series, 16 words, 3 stream series
+2025-11-02 14:17:53,557 - __main__ - INFO - WebSocket disconnected. Total: 0
